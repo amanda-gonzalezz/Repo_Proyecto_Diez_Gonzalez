@@ -1,0 +1,171 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "background": "#F2EFE6",
+  "data": {
+    "url": "datos/vis_03_tramos.csv"
+  },
+  "width": "container",
+  "height": 320,
+  "title": {
+    "text": "Qué parte de los votos de su lista obtiene cada lugar, según cuánto gastó"
+  },
+  "encoding": {
+    "x": {
+      "field": "tramo",
+      "type": "nominal",
+      "title": "Cuánto puso el candidato de la campaña de su lista",
+      "sort": [
+        "0 a 10%",
+        "10 a 20%",
+        "20 a 30%",
+        "30 a 50%",
+        "más de 50%"
+      ],
+      "axis": {
+        "labelAngle": 0,
+        "labelFontSize": 11
+      }
+    },
+    "xOffset": {
+      "field": "grupo",
+      "sort": [
+        "Va primero en su lista",
+        "Va más atrás"
+      ]
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "bar",
+        "cornerRadiusEnd": 2
+      },
+      "encoding": {
+        "y": {
+          "field": "pct",
+          "type": "quantitative",
+          "title": "% de los votos de su lista (promedio)",
+          "scale": {
+            "domain": [
+              0,
+              60
+            ]
+          }
+        },
+        "color": {
+          "field": "grupo",
+          "type": "nominal",
+          "title": null,
+          "scale": {
+            "domain": [
+              "Va primero en su lista",
+              "Va más atrás"
+            ],
+            "range": [
+              "#2340D8",
+              "#A8A29A"
+            ]
+          }
+        },
+        "tooltip": [
+          {
+            "field": "tramo",
+            "type": "nominal",
+            "title": "Gasto"
+          },
+          {
+            "field": "grupo",
+            "type": "nominal",
+            "title": "Grupo"
+          },
+          {
+            "field": "pct",
+            "type": "quantitative",
+            "title": "% de los votos de su lista",
+            "format": ".1f"
+          },
+          {
+            "field": "candidaturas",
+            "type": "quantitative",
+            "title": "Candidaturas"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "dy": -7,
+        "font": "Inter, system-ui, sans-serif",
+        "fontSize": 11,
+        "color": "#14110F",
+        "fontWeight": 700
+      },
+      "encoding": {
+        "y": {
+          "field": "pct",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              60
+            ]
+          }
+        },
+        "text": {
+          "field": "pct",
+          "type": "quantitative",
+          "format": ".0f"
+        }
+      }
+    }
+  ],
+  "config": {
+    "view": {
+      "strokeWidth": 0
+    },
+    "axis": {
+      "labelFont": "Inter, system-ui, sans-serif",
+      "titleFont": "Inter, system-ui, sans-serif",
+      "labelColor": "#14110F",
+      "titleColor": "#14110F",
+      "labelFontSize": 11,
+      "titleFontSize": 10.5,
+      "titleFontWeight": 600,
+      "domainColor": "#14110F",
+      "tickColor": "#14110F",
+      "grid": false,
+      "labelPadding": 6,
+      "titlePadding": 14
+    },
+    "legend": {
+      "labelFont": "Inter, system-ui, sans-serif",
+      "titleFont": "Inter, system-ui, sans-serif",
+      "labelColor": "#14110F",
+      "titleColor": "#14110F",
+      "labelFontSize": 11,
+      "titleFontSize": 10.5,
+      "symbolType": "circle",
+      "orient": "top",
+      "direction": "horizontal",
+      "title": null,
+      "offset": 8
+    },
+    "title": {
+      "font": "Inter, system-ui, sans-serif",
+      "fontSize": 14,
+      "color": "#14110F",
+      "anchor": "start",
+      "offset": 14,
+      "fontWeight": 700,
+      "subtitleFont": "Inter, system-ui, sans-serif"
+    },
+    "background": "#F2EFE6"
+  },
+  "padding": {
+    "left": 4,
+    "top": 4,
+    "right": 10,
+    "bottom": 8
+  }
+}

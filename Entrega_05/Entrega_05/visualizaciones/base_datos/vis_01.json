@@ -1,0 +1,250 @@
+{
+  "data": {
+    "url": "datos/vis_01_parte_justa.csv",
+    "format": {
+      "type": "csv"
+    }
+  },
+  "width": "container",
+  "height": 320,
+  "title": "Qué parte de los votos de su lista obtiene cada lugar",
+  "layer": [
+    {
+      "params": [
+        {
+          "name": "largo",
+          "select": {
+            "type": "point",
+            "fields": [
+              "grupo"
+            ]
+          },
+          "value": [
+            {
+              "grupo": "Todas las listas"
+            }
+          ],
+          "bind": {
+            "grupo": {
+              "input": "radio",
+              "name": "Largo de la lista:  ",
+              "options": [
+                "Todas las listas",
+                "Listas de 3 o 4 nombres",
+                "Listas de 5 a 7 nombres",
+                "Listas de 8 o mas nombres"
+              ],
+              "labels": [
+                "Todas  ",
+                "3 o 4 nombres  ",
+                "5 a 7 nombres  ",
+                "8 o más nombres  "
+              ]
+            }
+          }
+        }
+      ],
+      "transform": [
+        {
+          "filter": {
+            "param": "largo"
+          }
+        }
+      ],
+      "mark": {
+        "type": "bar",
+        "size": 38,
+        "cornerRadiusEnd": 2
+      },
+      "encoding": {
+        "x": {
+          "field": "posicion_etq",
+          "type": "nominal",
+          "title": "Lugar que ocupa en la lista",
+          "sort": null,
+          "axis": {
+            "labelAngle": 0,
+            "labelFontSize": 11,
+            "labelFontWeight": 600
+          }
+        },
+        "y": {
+          "field": "pct_votos",
+          "type": "quantitative",
+          "title": "% de los votos de su lista",
+          "scale": {
+            "domain": [
+              0,
+              50
+            ]
+          }
+        },
+        "tooltip": [
+          {
+            "field": "posicion_etq",
+            "type": "nominal",
+            "title": "Lugar en la lista"
+          },
+          {
+            "field": "pct_votos",
+            "type": "quantitative",
+            "title": "% de votos de la lista",
+            "format": ".1f"
+          },
+          {
+            "field": "parte_justa",
+            "type": "quantitative",
+            "title": "Su parte justa sería",
+            "format": ".1f"
+          },
+          {
+            "field": "veces_parte_justa",
+            "type": "quantitative",
+            "title": "Veces su parte justa",
+            "format": ".2f"
+          },
+          {
+            "field": "candidaturas",
+            "type": "quantitative",
+            "title": "Candidaturas"
+          }
+        ],
+        "color": {
+          "condition": {
+            "test": "datum.posicion == 1",
+            "value": "#2340D8"
+          },
+          "value": "#A8A29A"
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": {
+            "param": "largo"
+          }
+        }
+      ],
+      "mark": {
+        "type": "tick",
+        "thickness": 3,
+        "size": 52,
+        "color": "#14110F"
+      },
+      "encoding": {
+        "x": {
+          "field": "posicion_etq",
+          "type": "nominal",
+          "title": "Lugar que ocupa en la lista",
+          "sort": null,
+          "axis": {
+            "labelAngle": 0,
+            "labelFontSize": 11,
+            "labelFontWeight": 600
+          }
+        },
+        "y": {
+          "field": "parte_justa",
+          "type": "quantitative",
+          "title": "% de los votos de su lista"
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": {
+            "param": "largo"
+          }
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "dy": -9,
+        "font": "Inter, system-ui, sans-serif",
+        "fontSize": 11,
+        "color": "#14110F",
+        "fontWeight": 700
+      },
+      "encoding": {
+        "x": {
+          "field": "posicion_etq",
+          "type": "nominal",
+          "title": "Lugar que ocupa en la lista",
+          "sort": null,
+          "axis": {
+            "labelAngle": 0,
+            "labelFontSize": 11,
+            "labelFontWeight": 600
+          }
+        },
+        "y": {
+          "field": "pct_votos",
+          "type": "quantitative",
+          "title": "% de los votos de su lista",
+          "scale": {
+            "domain": [
+              0,
+              50
+            ]
+          }
+        },
+        "text": {
+          "field": "pct_votos",
+          "type": "quantitative",
+          "format": ".0f"
+        }
+      }
+    }
+  ],
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "config": {
+    "view": {
+      "strokeWidth": 0
+    },
+    "axis": {
+      "labelFont": "Inter, system-ui, sans-serif",
+      "titleFont": "Inter, system-ui, sans-serif",
+      "labelColor": "#14110F",
+      "titleColor": "#14110F",
+      "labelFontSize": 11,
+      "titleFontSize": 10.5,
+      "titleFontWeight": 600,
+      "domainColor": "#14110F",
+      "tickColor": "#14110F",
+      "grid": false,
+      "labelPadding": 6,
+      "titlePadding": 14
+    },
+    "legend": {
+      "labelFont": "Inter, system-ui, sans-serif",
+      "titleFont": "Inter, system-ui, sans-serif",
+      "labelColor": "#14110F",
+      "titleColor": "#14110F",
+      "labelFontSize": 11,
+      "titleFontSize": 10.5,
+      "symbolType": "circle",
+      "orient": "top",
+      "direction": "horizontal",
+      "title": null,
+      "offset": 8
+    },
+    "title": {
+      "font": "Inter, system-ui, sans-serif",
+      "fontSize": 14,
+      "color": "#14110F",
+      "anchor": "start",
+      "offset": 14,
+      "fontWeight": 700,
+      "subtitleFont": "Inter, system-ui, sans-serif"
+    },
+    "background": "#F2EFE6"
+  },
+  "padding": {
+    "left": 4,
+    "top": 4,
+    "right": 10,
+    "bottom": 8
+  }
+}

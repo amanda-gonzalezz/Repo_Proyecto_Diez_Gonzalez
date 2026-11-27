@@ -1,0 +1,166 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "background": "#F2EFE6",
+  "data": {
+    "url": "datos/vis_02_margen.csv"
+  },
+  "transform": [
+    {
+      "window": [
+        {
+          "op": "row_number",
+          "as": "i"
+        }
+      ],
+      "sort": [
+        {
+          "field": "margen",
+          "order": "descending"
+        }
+      ]
+    },
+    {
+      "calculate": "(datum.i - 1) % 22",
+      "as": "col"
+    },
+    {
+      "calculate": "floor((datum.i - 1) / 22)",
+      "as": "fila"
+    }
+  ],
+  "width": "container",
+  "height": 330,
+  "title": {
+    "text": "Quién ganó en las 246 listas donde el primero no era quien más gastó"
+  },
+  "mark": {
+    "type": "square",
+    "size": 330,
+    "stroke": "#F2EFE6",
+    "strokeWidth": 2
+  },
+  "encoding": {
+    "x": {
+      "field": "col",
+      "type": "quantitative",
+      "axis": null,
+      "scale": {
+        "domain": [
+          -0.6,
+          21.6
+        ],
+        "nice": false
+      }
+    },
+    "y": {
+      "field": "fila",
+      "type": "quantitative",
+      "axis": null,
+      "scale": {
+        "domain": [
+          11.6,
+          -0.6
+        ],
+        "nice": false
+      }
+    },
+    "color": {
+      "field": "gana",
+      "type": "nominal",
+      "scale": {
+        "domain": [
+          "El que iba primero",
+          "El que más gastó"
+        ],
+        "range": [
+          "#2340D8",
+          "#1E8C5A"
+        ]
+      },
+      "legend": {
+        "labelExpr": "datum.label === 'El que iba primero' ? 'Ganó el que iba primero: 161 listas' : 'Ganó el que más gastó: 85 listas'"
+      }
+    },
+    "tooltip": [
+      {
+        "field": "circunscripcion",
+        "type": "nominal",
+        "title": "Circunscripción"
+      },
+      {
+        "field": "pacto",
+        "type": "nominal",
+        "title": "Lista"
+      },
+      {
+        "field": "nombre_pos1",
+        "type": "nominal",
+        "title": "1° de la lista"
+      },
+      {
+        "field": "nombre_plata",
+        "type": "nominal",
+        "title": "El que más gastó"
+      },
+      {
+        "field": "margen",
+        "type": "quantitative",
+        "title": "Diferencia en puntos",
+        "format": "+.1f"
+      },
+      {
+        "field": "gana",
+        "type": "nominal",
+        "title": "Ganó"
+      }
+    ]
+  },
+  "config": {
+    "view": {
+      "strokeWidth": 0
+    },
+    "axis": {
+      "labelFont": "Inter, system-ui, sans-serif",
+      "titleFont": "Inter, system-ui, sans-serif",
+      "labelColor": "#14110F",
+      "titleColor": "#14110F",
+      "labelFontSize": 11,
+      "titleFontSize": 10.5,
+      "titleFontWeight": 600,
+      "domainColor": "#14110F",
+      "tickColor": "#14110F",
+      "grid": false,
+      "labelPadding": 6,
+      "titlePadding": 14
+    },
+    "legend": {
+      "labelFont": "Inter, system-ui, sans-serif",
+      "titleFont": "Inter, system-ui, sans-serif",
+      "labelColor": "#14110F",
+      "titleColor": "#14110F",
+      "labelFontSize": 11,
+      "titleFontSize": 10.5,
+      "symbolType": "circle",
+      "orient": "top",
+      "direction": "horizontal",
+      "title": null,
+      "offset": 8
+    },
+    "title": {
+      "font": "Inter, system-ui, sans-serif",
+      "fontSize": 14,
+      "color": "#14110F",
+      "anchor": "start",
+      "offset": 14,
+      "fontWeight": 700,
+      "subtitleFont": "Inter, system-ui, sans-serif"
+    },
+    "background": "#F2EFE6"
+  },
+  "padding": {
+    "left": 4,
+    "top": 4,
+    "right": 10,
+    "bottom": 8
+  }
+}

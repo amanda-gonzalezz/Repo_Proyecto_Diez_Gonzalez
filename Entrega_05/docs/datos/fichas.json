@@ -1,0 +1,106 @@
+[
+  {
+    "titulo": "Ganaron desde abajo de la lista",
+    "fichas": [
+      {
+        "nombre": "Cristian Godofredo Villanueva Rosales",
+        "partido": "Independientes",
+        "circunscripcion": "Arica",
+        "lista": "F",
+        "posicion": 8,
+        "tamano": 9,
+        "votos": 2116,
+        "pct": 26.8,
+        "gasto": 1524400,
+        "cuenta": "Aprueba",
+        "electo": true,
+        "texto": "Obtuvo el 27% de los votos de su lista desde el penúltimo lugar de la papeleta, y con eso el cupo."
+      },
+      {
+        "nombre": "Valeria Patricia Chacana Alarcon",
+        "partido": "Partido Comunista de Chile",
+        "circunscripcion": "Elqui",
+        "lista": "C",
+        "posicion": 5,
+        "tamano": 8,
+        "votos": 13539,
+        "pct": 47.0,
+        "gasto": 3174928,
+        "cuenta": "Aprueba",
+        "electo": true,
+        "texto": "Desde la mitad de la papeleta obtuvo casi la mitad de todos los votos de su lista, y con eso se quedó con el cupo."
+      },
+      {
+        "nombre": "Emilio Cristian Bianchi Cañas",
+        "partido": "Independientes",
+        "circunscripcion": "Copiapó",
+        "lista": "I",
+        "posicion": 8,
+        "tamano": 8,
+        "votos": 4998,
+        "pct": 35.7,
+        "gasto": 4348990,
+        "cuenta": "Aprueba con observaciones",
+        "electo": true,
+        "texto": "Iba último entre ocho nombres y fue el más votado de su lista: 4.998 votos, cuatro veces los del que encabezaba la papeleta. Él salió electo y el primero no."
+      }
+    ]
+  },
+  {
+    "titulo": "Le ganó al que iba primero, gastando menos",
+    "fichas": [
+      {
+        "nombre": "Romina Cecilia Cifuentes Gonzalez",
+        "partido": "Partido Republicano de Chile",
+        "circunscripcion": "Arica",
+        "lista": "Y",
+        "posicion": 2,
+        "tamano": 10,
+        "votos": 4472,
+        "pct": 21.5,
+        "gasto": 605000,
+        "cuenta": "Aprueba",
+        "electo": true,
+        "texto": "Superó por 230 votos al que iba primero en su lista, gastando seis veces menos que él. Los dos salieron electos, porque la lista ganó tres cupos, pero la más votada fue ella."
+      }
+    ]
+  },
+  {
+    "titulo": "Fue primero y no gastó nada",
+    "fichas": [
+      {
+        "nombre": "Felipe Andres Serey Guerra",
+        "partido": "Partido Republicano de Chile",
+        "circunscripcion": "Santiago VI",
+        "lista": "Y",
+        "posicion": 1,
+        "tamano": 3,
+        "votos": 35566,
+        "pct": 57.4,
+        "gasto": 0,
+        "cuenta": "Aprueba",
+        "electo": true,
+        "texto": "Declaró cero gastos de campaña y el Servel le aprobó la cuenta. Obtuvo el 57% de los votos de su lista y salió electo. El que iba segundo gastó $13,1 millones y obtuvo el 16%."
+      }
+    ]
+  },
+  {
+    "titulo": "Gastó $70 millones y no salió",
+    "fichas": [
+      {
+        "nombre": "Viviana Andrea Casas-Cordero Yañez",
+        "partido": "Partido Republicano de Chile",
+        "circunscripcion": "Santiago IV",
+        "lista": "Y",
+        "posicion": 2,
+        "tamano": 4,
+        "votos": 41473,
+        "pct": 31.6,
+        "gasto": 70864748,
+        "cuenta": "Sin información",
+        "electo": false,
+        "texto": "La campaña más cara de todas las que no salieron electas. Iba segunda. El que iba primero gastó $49,0 millones, obtuvo el 46% de los votos de la lista contra su 32%, y se quedó con el único cupo que ganó la lista."
+      }
+    ]
+  }
+]

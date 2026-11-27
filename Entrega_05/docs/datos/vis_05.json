@@ -1,0 +1,253 @@
+{
+ "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+ "background": "#F2EFE6",
+ "data": {
+  "url": "datos/vis_05_cargo_previo.csv"
+ },
+ "width": "container",
+ "height": 200,
+ "title": {
+  "text": "En qué porcentaje de las listas ganó el que iba primero, sacando a los consejeros en ejercicio"
+ },
+ "layer": [
+  {
+   "mark": {
+    "type": "bar",
+    "size": 34,
+    "cornerRadiusEnd": 2,
+    "color": "#2340D8"
+   },
+   "encoding": {
+    "x": {
+     "field": "pct",
+     "type": "quantitative",
+     "title": "% de listas donde el más votado era el que iba primero",
+     "scale": {
+      "domain": [
+       0,
+       100
+      ]
+     },
+     "axis": {
+      "values": [
+       0,
+       50,
+       100
+      ]
+     }
+    },
+    "y": {
+     "field": "grupo",
+     "type": "nominal",
+     "title": null,
+     "sort": [
+      "Todas las listas",
+      "Las que encabeza un consejero",
+      "Las que no"
+     ],
+     "axis": {
+      "labelFontSize": 11,
+      "labelFontWeight": 600,
+      "labelPadding": 8,
+      "labelLimit": 220,
+      "domain": false,
+      "ticks": false
+     }
+    },
+    "tooltip": [
+     {
+      "field": "grupo",
+      "type": "nominal",
+      "title": "Grupo"
+     },
+     {
+      "field": "listas",
+      "type": "quantitative",
+      "title": "Listas de 3 o más"
+     },
+     {
+      "field": "gano_el_primero",
+      "type": "quantitative",
+      "title": "Listas donde ganó el 1°"
+     },
+     {
+      "field": "pct",
+      "type": "quantitative",
+      "title": "% de las listas",
+      "format": ".1f"
+     },
+     {
+      "field": "azar",
+      "type": "quantitative",
+      "title": "Esperado por azar %",
+      "format": ".1f"
+     }
+    ]
+   }
+  },
+  {
+   "mark": {
+    "type": "tick",
+    "thickness": 3,
+    "size": 38,
+    "color": "#14110F"
+   },
+   "encoding": {
+    "x": {
+     "field": "azar",
+     "type": "quantitative",
+     "title": "% de listas donde el más votado era el que iba primero",
+     "scale": {
+      "domain": [
+       0,
+       100
+      ]
+     }
+    },
+    "y": {
+     "field": "grupo",
+     "type": "nominal",
+     "title": null,
+     "sort": [
+      "Todas las listas",
+      "Las que encabeza un consejero",
+      "Las que no"
+     ],
+     "axis": {
+      "labelFontSize": 11,
+      "labelFontWeight": 600,
+      "labelPadding": 8,
+      "labelLimit": 220,
+      "domain": false,
+      "ticks": false
+     }
+    },
+    "tooltip": [
+     {
+      "field": "grupo",
+      "type": "nominal",
+      "title": "Grupo"
+     },
+     {
+      "field": "listas",
+      "type": "quantitative",
+      "title": "Listas de 3 o más"
+     },
+     {
+      "field": "gano_el_primero",
+      "type": "quantitative",
+      "title": "Listas donde ganó el 1°"
+     },
+     {
+      "field": "pct",
+      "type": "quantitative",
+      "title": "% de las listas",
+      "format": ".1f"
+     },
+     {
+      "field": "azar",
+      "type": "quantitative",
+      "title": "Esperado por azar %",
+      "format": ".1f"
+     }
+    ]
+   }
+  },
+  {
+   "mark": {
+    "type": "text",
+    "dx": 7,
+    "align": "left",
+    "font": "Inter, system-ui, sans-serif",
+    "fontWeight": 700,
+    "fontSize": 11,
+    "color": "#14110F"
+   },
+   "encoding": {
+    "x": {
+     "field": "pct",
+     "type": "quantitative",
+     "title": "% de listas donde el más votado era el que iba primero",
+     "scale": {
+      "domain": [
+       0,
+       100
+      ]
+     },
+     "axis": {
+      "values": [
+       0,
+       50,
+       100
+      ]
+     }
+    },
+    "y": {
+     "field": "grupo",
+     "type": "nominal",
+     "title": null,
+     "sort": [
+      "Todas las listas",
+      "Las que encabeza un consejero",
+      "Las que no"
+     ],
+     "axis": {
+      "labelFontSize": 11,
+      "labelFontWeight": 600,
+      "labelPadding": 8,
+      "labelLimit": 220,
+      "domain": false,
+      "ticks": false
+     }
+    },
+    "text": {
+     "field": "pct",
+     "type": "quantitative",
+     "format": ".0f"
+    }
+   }
+  }
+ ],
+ "config": {
+  "view": {
+   "strokeWidth": 0
+  },
+  "axis": {
+   "labelFont": "Inter, system-ui, sans-serif",
+   "titleFont": "Inter, system-ui, sans-serif",
+   "labelColor": "#14110F",
+   "titleColor": "#14110F",
+   "labelFontSize": 11,
+   "titleFontSize": 10.5,
+   "titleFontWeight": 600,
+   "domainColor": "#14110F",
+   "tickColor": "#14110F",
+   "grid": false,
+   "labelPadding": 6,
+   "titlePadding": 14
+  },
+  "legend": {
+   "labelFont": "Inter, system-ui, sans-serif",
+   "titleFont": "Inter, system-ui, sans-serif",
+   "labelColor": "#14110F",
+   "titleColor": "#14110F",
+   "labelFontSize": 11,
+   "titleFontSize": 10.5,
+   "symbolType": "circle",
+   "orient": "top",
+   "direction": "horizontal",
+   "title": null,
+   "offset": 8
+  },
+  "title": {
+   "font": "Inter, system-ui, sans-serif",
+   "fontSize": 14,
+   "color": "#14110F",
+   "anchor": "start",
+   "offset": 14,
+   "fontWeight": 700,
+   "subtitleFont": "Inter, system-ui, sans-serif"
+  },
+  "background": "#F2EFE6"
+ }
+}
