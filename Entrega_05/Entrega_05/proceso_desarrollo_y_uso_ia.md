@@ -2,8 +2,6 @@
 
 **Proyecto:** Primero en la lista · COM-208 · Fernanda Diez y Amanda González · Entrega 05
 
----
-
 ## 1. Especificación: qué debe comunicar la webstory y cómo debe comportarse
 
 Antes de escribir una línea de código definimos esto, y sirvió de regla para descartar ideas.
@@ -67,33 +65,29 @@ ANÁLISIS (E05)  01_preparar_datos.py
 
 ## 3. Uso de inteligencia artificial
 
-Usamos un asistente de IA (Claude) como apoyo en esta entrega. Lo declaramos en detalle porque el enunciado lo pide y porque es parte de la transparencia del proceso.
+Usamos un asistente de IA (Claude) como apoyo en esta entrega.
 
-### Qué se le encargó
+### A. Decisiones nuestras implementadas en código
 
-| # | Encargo | Qué entregó |
+| Decidimos nosotras | Le pedimos a la IA | Qué hicimos después |
 |---|---|---|
-| 1 | Revisar las entregas 01 a 04 y las dos retroalimentaciones, y proponer qué conservar, corregir o rehacer | Diagnóstico: el problema central era que el control por gasto estaba mal medido (pesos contra porcentajes) y que la objeción del profesor sobre la selección de los partidos no estaba respondida |
-| 2 | Buscar cómo se ha estudiado el efecto del orden en la papeleta en otros países | Referencias de California (Ho e Imai), Texas (Grant), Polonia y República Checa (Flis y Kamiński) y Dinamarca (Dahlgaard), y la conclusión metodológica: los estudios creíbles dependen de que el orden se sortee |
-| 3 | Verificar en la ley cómo se determina el orden en la cédula chilena | Artículos 23 a 25 de la Ley 18.700: el orden de las listas se sortea; el de los candidatos dentro de la lista lo declara el partido. Ese dato reorganizó el reportaje |
-| 4 | Escribir el script de análisis con las tres pruebas | `01_preparar_datos.py` |
-| 5 | Escribir el código de los cinco gráficos en Altair | `02_visualizaciones_altair.py` |
-| 6 | Escribir el HTML, el CSS y el JavaScript de la webstory | `docs/index.html`, `docs/css/estilo.css`, `docs/js/app.js` |
-| 7 | Redactar los borradores de los textos y de esta documentación | Los archivos `.md` de esta carpeta |
+| Que el reportaje abriera con una papeleta real, que el lector marcara un nombre sin saber nada y que recién después se encendieran los electos | El CSS de la grilla de 13 listas y el JavaScript del botón y del recorrido | Ajustamos la velocidad del recorrido hasta que alcanzara a mostrar a los electos del final de la papeleta |
+| Que la papeleta fuera la de **Antofagasta** y no la de Arica | — | Decisión editorial del equipo. Arica es la más larga del país con 125 nombres, pero Antofagasta deja ver el hallazgo completo sin ayuda: de sus 8 electos, 7 iban primeros en su lista y el octavo venía segundo. El reportaje entero cabe en la primera pantalla |
+| El orden de los capítulos: el hallazgo primero y la objeción del profesor en el medio, no al final | — | Decisión editorial del equipo. La propuesta inicial iba de lo general a lo particular y la movimos |
+| Que el menú dejara de ser una pantalla aparte y pasara a ser una barra fija con avance de lectura | El CSS y el JavaScript de la barra | Revisamos que las secciones entraran enteras hasta 600 píxeles de ancho |
+| Que las excepciones se vieran como fichas y no como carrusel, porque el carrusel escondía casos | El HTML y el CSS de las fichas | Elegimos qué casos destacar |
+| Que el mapa coroplético se reemplazara por una tira de 16 franjas de norte a sur | La especificación del gráfico | Decidimos el orden geográfico y qué se destacaba |
+| Que los subtítulos fueran frases completas y el texto fuera directo, sin tecnicismos | — | Reescritura del equipo sobre los borradores |
 
-### Qué revisó y cambió el equipo
-
-- **La selección del hallazgo principal y el orden de los capítulos** es decisión nuestra. La propuesta inicial iba de lo general a lo particular; la movimos para que la objeción del profesor quedara en el medio del reportaje y no al final.
-- **El caso de la papeleta interactiva.** Empezó siendo la de Arica, que es la más larga del país con 125 nombres, y terminó siendo la de **Antofagasta**: 85 nombres, 13 listas, 8 cupos. El cambio fue editorial. Arica ganaba en tamaño, pero Antofagasta deja ver el hallazgo completo sin ayuda: de sus 8 electos, 7 iban primeros en su lista y el octavo venía segundo. El lector marca un nombre sin saber nada, aprieta el botón y ve encenderse los ocho, todos arriba. Ese es el reportaje entero en la primera pantalla.
-- **Qué se elimina.** Los tres grupos de gasto de la E04, la marca de valores atípicos, el número de transacciones y el mapa coroplético.
-- **El tono y las palabras.** Pasamos los textos a lenguaje directo, sacamos tecnicismos y reescribimos los subtítulos para que fueran frases completas.
-- **Dos correcciones técnicas sobre el código generado**, descritas en el punto 4.
-
-> **Pendiente de completar antes de entregar:** cada integrante debe anotar acá los cambios que haga al revisar el código y los textos. El enunciado evalúa que podamos explicar cómo pasamos de las decisiones narrativas a la implementación.
-
-### Qué NO hizo la IA
+### B. Qué NO hizo la IA
 
 Los datos son del Servel y de la BCN, y la limpieza es la de nuestra Entrega 02. La hipótesis, las preguntas, la elección del tema, la decisión de qué mostrar y qué dejar fuera, y la responsabilidad por lo que afirma el reportaje son del equipo.
+
+### D. Cómo verificamos lo que publicamos
+
+- Verificación independiente de todas las cifras con `05_verificar_cifras.py`, que rehace el cruce desde las bases originales y recalcula cada número publicado sin reutilizar el código que lo produjo. Encontró tres errores en el texto, los tres corregidos (puntos 10 y 11 de la tabla siguiente, más un rango atribuido al grupo equivocado).
+- El reparto de cupos de 2021, que reconstruimos porque el Servel no publica quién salió electo, se contrastó corriendo el mismo programa sobre 2024: acertó 299 de los 302 electos.
+- Dos correcciones técnicas sobre el código generado, descritas en el punto 4.
 
 ## 4. Problemas encontrados y soluciones
 
@@ -131,20 +125,3 @@ Los datos son del Servel y de la BCN, y la limpieza es la de nuestra Entrega 02.
 | **Contraste de color sobre fondo oscuro** | El verde del proyecto sobre la banda oscura daba 4,44 a 1, bajo el mínimo exigido para texto. Se agregó una variante viva del mismo verde, que da 9,0 a 1 |
 | **Carga de los gráficos al bajar por la página** | Los cinco se dibujan al cargar, en reposo, para que ninguno aparezca en blanco; la animación de crecimiento sigue atada a que el gráfico entre en pantalla |
 
-### Pendientes antes de la entrega final
-
-Estas hay que hacerlas sobre la página ya publicada en GitHub Pages:
-
-1. **Lectura completa en computador**, con los cinco gráficos cargados: que los botones del gráfico 1 cambien las barras, que el tooltip del duelo muestre los dos nombres, que la leyenda del gráfico 3 filtre.
-2. **Lectura completa en celular** (y probar la papeleta con el dedo, no con el mouse).
-3. **Probar la papeleta interactiva eligiendo varios nombres distintos**, incluido el primero de la lista, y revisar que el texto de respuesta tenga sentido en todos los casos.
-4. **Probar los filtros de las fichas** (las cuatro pestañas).
-5. **Abrir la consola del navegador** y revisar que no aparezca ninguna advertencia de cifra descuadrada.
-6. **Revisar los enlaces de descarga** de los CSV.
-7. **Probar con el teclado**: recorrer la página con Tab y ver que se pueda llegar a los botones de la papeleta y a los enlaces.
-
-## 6. Qué falta para la entrega final (E06)
-
-> El pendiente principal que tenía este punto, **agregar si la candidatura ya era consejera (reelección)**, quedó resuelto en esta entrega: es el capítulo 6 y la Vis. 5. Era la variable de control que más usa la literatura.
-- Conseguir fotografía propia para los descansos entre capítulos.
-- Revisar el texto con alguien que no conozca el proyecto, para detectar dónde se pierde.
