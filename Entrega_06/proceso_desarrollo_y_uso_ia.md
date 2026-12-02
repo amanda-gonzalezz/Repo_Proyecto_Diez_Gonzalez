@@ -22,9 +22,6 @@ escriben los nombres distinto, con y sin segundo apellido, con y sin tildes, a v
 cambiado. Los que no calzaban exacto los revisamos a mano. El resultado es una sola base con
 2.515 candidaturas de 66 circunscripciones.
 
-Enviamos además una Solicitud de Transparencia a Servel pidiendo un desglose más detallado del
-gasto por candidato. Trabajamos con el reporte consolidado público.
-
 ### La decisión metodológica que cambió el reportaje
 
 La propuesta original comparaba a todos los candidatos del país entre sí, en un gráfico de
