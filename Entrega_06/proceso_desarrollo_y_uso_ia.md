@@ -316,4 +316,3 @@ Para que quede explícito, estas son las decisiones del proyecto y son todas nue
   controlando por gasto, pero decidimos que un coeficiente no comunica a un lector general lo
   que comunica un conteo de listas. La cifra está en la base, no en el sitio.
 - No pudimos identificar causalidad, y está dicho en el reportaje.
-- La respuesta a la Solicitud de Transparencia no alcanzó a incorporarse.
