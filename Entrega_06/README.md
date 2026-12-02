@@ -97,9 +97,6 @@ azar se calcula lista por lista como 1 dividido por su tamaño.
   mapa de calor de Chile con buscador por región y macrozona. Terminó siendo un gráfico de barras
   ordenado de norte a sur, que permite comparar valores con precisión, cosa que un mapa de calor
   no hace bien. El territorio igual quedó en la pieza, como esquema de las 66 circunscripciones.
-- **La Solicitud de Transparencia por el desglose de gasto.** Pedimos a Servel un desglose más
-  detallado del gasto por candidato. Trabajamos con el reporte consolidado público, que entrega
-  los montos de forma más agregada de lo que nos habría servido.
 
 ### Preguntas de la Entrega 01, una por una
 
