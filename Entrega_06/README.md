@@ -145,7 +145,7 @@ Usamos asistencia de IA solo para la implementación técnica del sitio, que es 
 permite. El detalle completo, encargo por encargo, está en
 [`proceso_desarrollo_y_uso_ia.md`](proceso_desarrollo_y_uso_ia.md). En resumen:
 
-- **Nuestro, sin excepción:** la hipótesis, la búsqueda y limpieza de datos, todos los cálculos,
+- **Nuestro:** la hipótesis, la búsqueda y limpieza de datos, todos los cálculos,
   la decisión de comparar dentro de la lista, qué controles aplicar, qué entra y qué queda fuera
   de la muestra, el reporteo de los casos del capítulo 7, todos los textos, la estructura
   narrativa, la identidad visual y qué se muestra y qué no.
