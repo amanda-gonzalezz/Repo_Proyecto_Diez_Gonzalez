@@ -1,0 +1,688 @@
+[
+{
+"n": "Ximena Novoa Perez",
+"c": "Aisén",
+"p": 2,
+"t": 4,
+"g": "dos"
+},
+{
+"n": "Alejandro Rodrigo Cifuentes Mancilla",
+"c": "Antofagasta",
+"p": 2,
+"t": 6,
+"g": "dos"
+},
+{
+"n": "Maria Jose Victoriano Cautivo",
+"c": "Arica",
+"p": 2,
+"t": 11,
+"g": "dos"
+},
+{
+"n": "Sofia Clavijo Medalla",
+"c": "Arica",
+"p": 2,
+"t": 11,
+"g": "dos"
+},
+{
+"n": "Romina Cecilia Cifuentes Gonzalez",
+"c": "Arica",
+"p": 2,
+"t": 10,
+"g": "dos"
+},
+{
+"n": "Alex Ramirez Ortiz",
+"c": "Cachapoal II",
+"p": 2,
+"t": 8,
+"g": "dos"
+},
+{
+"n": "Manuel Antonio Morales Burgos",
+"c": "Cachapoal II",
+"p": 2,
+"t": 5,
+"g": "dos"
+},
+{
+"n": "Rodrigo Rivera Tejeda",
+"c": "Capitán Prat",
+"p": 2,
+"t": 2,
+"g": "dos"
+},
+{
+"n": "Jose Ignacio Gonzalez Pino",
+"c": "Cardenal Caro",
+"p": 2,
+"t": 2,
+"g": "dos"
+},
+{
+"n": "Hans Van Der Molen Mora",
+"c": "Cautín I",
+"p": 2,
+"t": 7,
+"g": "dos"
+},
+{
+"n": "Gilda Mendoza Vasquez",
+"c": "Cautín II",
+"p": 2,
+"t": 8,
+"g": "dos"
+},
+{
+"n": "Mauricio Eduardo Devaud Morales",
+"c": "Cautín II",
+"p": 2,
+"t": 6,
+"g": "dos"
+},
+{
+"n": "Jose Lizama Diaz",
+"c": "Cautín II",
+"p": 2,
+"t": 5,
+"g": "dos"
+},
+{
+"n": "Manuel Hugo Reyes Cuello",
+"c": "Chañaral",
+"p": 2,
+"t": 2,
+"g": "dos"
+},
+{
+"n": "Freddy Rubina Aracena",
+"c": "Chañaral",
+"p": 2,
+"t": 2,
+"g": "dos"
+},
+{
+"n": "Javier Cabello Stom",
+"c": "Chiloé",
+"p": 2,
+"t": 4,
+"g": "dos"
+},
+{
+"n": "Angel Gonzalez Aguilera",
+"c": "Choapa",
+"p": 2,
+"t": 3,
+"g": "dos"
+},
+{
+"n": "Denis Enrique Cortes Vargas",
+"c": "Choapa",
+"p": 2,
+"t": 4,
+"g": "dos"
+},
+{
+"n": "Pedro Venegas Castro",
+"c": "Concepción II",
+"p": 2,
+"t": 6,
+"g": "dos"
+},
+{
+"n": "Francisco Cortez Pallauta",
+"c": "Copiapó",
+"p": 2,
+"t": 7,
+"g": "dos"
+},
+{
+"n": "Benjamin Infante Rodriguez-peña",
+"c": "Coyhaique",
+"p": 2,
+"t": 6,
+"g": "dos"
+},
+{
+"n": "Pablo Guglielmi Asenjo",
+"c": "Coyhaique",
+"p": 2,
+"t": 6,
+"g": "dos"
+},
+{
+"n": "Mario Alexis Urra Zambrano",
+"c": "Diguillín",
+"p": 2,
+"t": 3,
+"g": "dos"
+},
+{
+"n": "Christopher Casanova Gonzalez",
+"c": "Diguillín",
+"p": 2,
+"t": 8,
+"g": "dos"
+},
+{
+"n": "Jorge Nelson Torres Torres",
+"c": "Huasco",
+"p": 2,
+"t": 3,
+"g": "dos"
+},
+{
+"n": "Igor Verdugo Herrera",
+"c": "Huasco",
+"p": 2,
+"t": 3,
+"g": "dos"
+},
+{
+"n": "Jorge Mariano Muñoz Gonzalez",
+"c": "Iquique",
+"p": 2,
+"t": 11,
+"g": "dos"
+},
+{
+"n": "Wilson Marcelo Ponce Hernandez",
+"c": "Itata",
+"p": 2,
+"t": 2,
+"g": "dos"
+},
+{
+"n": "Francisco Duran Ramirez",
+"c": "Linares",
+"p": 2,
+"t": 5,
+"g": "dos"
+},
+{
+"n": "Cesar Negron Barria",
+"c": "Llanquihue",
+"p": 2,
+"t": 6,
+"g": "dos"
+},
+{
+"n": "Patricia Del Carmen Gallardo Breuel",
+"c": "Llanquihue",
+"p": 2,
+"t": 4,
+"g": "dos"
+},
+{
+"n": "Robert Kurt Weissohn Heck",
+"c": "Magallanes",
+"p": 2,
+"t": 7,
+"g": "dos"
+},
+{
+"n": "Hugo Rolando Monsalves Castillo",
+"c": "Malleco",
+"p": 2,
+"t": 5,
+"g": "dos"
+},
+{
+"n": "Cristian Humberto Fuentes Duque",
+"c": "Marga Marga",
+"p": 2,
+"t": 3,
+"g": "dos"
+},
+{
+"n": "Eduardo Andres Parada Silva",
+"c": "Osorno",
+"p": 2,
+"t": 4,
+"g": "dos"
+},
+{
+"n": "Daniel Alexis Linares Zegarra",
+"c": "Parinacota",
+"p": 2,
+"t": 3,
+"g": "dos"
+},
+{
+"n": "Juan Ibacache Ibacache",
+"c": "Petorca",
+"p": 2,
+"t": 2,
+"g": "dos"
+},
+{
+"n": "Sergio Ruiz Aedo",
+"c": "Punilla",
+"p": 2,
+"t": 3,
+"g": "dos"
+},
+{
+"n": "Arnoldo Manuel Jimenez Venegas",
+"c": "Punilla",
+"p": 2,
+"t": 3,
+"g": "dos"
+},
+{
+"n": "Pablo Jimenez Acuña",
+"c": "Punilla",
+"p": 2,
+"t": 4,
+"g": "dos"
+},
+{
+"n": "Sarita Evelyne Jaramillo Arismendi",
+"c": "Ranco",
+"p": 2,
+"t": 5,
+"g": "dos"
+},
+{
+"n": "Leslie Susana Venegas Venegas",
+"c": "Santiago III",
+"p": 2,
+"t": 3,
+"g": "dos"
+},
+{
+"n": "Marcelo Zunino Poblete",
+"c": "Santiago V",
+"p": 2,
+"t": 3,
+"g": "dos"
+},
+{
+"n": "Gonzalo Montero Viveros",
+"c": "Talca",
+"p": 2,
+"t": 7,
+"g": "dos"
+},
+{
+"n": "Humberto Pablo Fuentes Lagos",
+"c": "Tocopilla",
+"p": 2,
+"t": 2,
+"g": "dos"
+},
+{
+"n": "Ariel Muñoz Morales",
+"c": "Valdivia",
+"p": 2,
+"t": 9,
+"g": "dos"
+},
+{
+"n": "Roberts Cordova Bustos",
+"c": "Biobío",
+"p": 3,
+"t": 5,
+"g": "tres"
+},
+{
+"n": "Claudio Alberto Schmincke Martinez",
+"c": "Cachapoal I",
+"p": 3,
+"t": 5,
+"g": "tres"
+},
+{
+"n": "Lucia Muñoz Sandoval",
+"c": "Cachapoal II",
+"p": 3,
+"t": 8,
+"g": "tres"
+},
+{
+"n": "Deysi Navarro Padilla",
+"c": "Cachapoal II",
+"p": 3,
+"t": 4,
+"g": "tres"
+},
+{
+"n": "Julio Nelson Marileo Calfuqueo",
+"c": "Cautín II",
+"p": 3,
+"t": 4,
+"g": "tres"
+},
+{
+"n": "Enzo Cristobal Parra Moscoso",
+"c": "Concepción I",
+"p": 3,
+"t": 5,
+"g": "tres"
+},
+{
+"n": "Yasna Lorena Jaramillo Riquelme",
+"c": "Concepción II",
+"p": 3,
+"t": 5,
+"g": "tres"
+},
+{
+"n": "Valeria Isidora Ortega Contreras",
+"c": "Cordillera",
+"p": 3,
+"t": 3,
+"g": "tres"
+},
+{
+"n": "Roman Pavez Lopez",
+"c": "Curicó",
+"p": 3,
+"t": 6,
+"g": "tres"
+},
+{
+"n": "Marcelo Cifuentes Cifuentes",
+"c": "Diguillín",
+"p": 3,
+"t": 8,
+"g": "tres"
+},
+{
+"n": "Nestor Jofre Nuñez",
+"c": "Iquique",
+"p": 3,
+"t": 10,
+"g": "tres"
+},
+{
+"n": "Luis Domingo Milla Ramirez",
+"c": "Iquique",
+"p": 3,
+"t": 8,
+"g": "tres"
+},
+{
+"n": "Rodrigo Arismendi Valenzuela",
+"c": "Llanquihue",
+"p": 3,
+"t": 8,
+"g": "tres"
+},
+{
+"n": "Nano Soto Muñoz",
+"c": "Magallanes",
+"p": 3,
+"t": 7,
+"g": "tres"
+},
+{
+"n": "Carlos Schwalm Urzua",
+"c": "Osorno",
+"p": 3,
+"t": 5,
+"g": "tres"
+},
+{
+"n": "Giselle Makarena Ahumada Espina",
+"c": "Quillota",
+"p": 3,
+"t": 3,
+"g": "tres"
+},
+{
+"n": "Sebastian Andres Gomez Perez",
+"c": "Ranco",
+"p": 3,
+"t": 5,
+"g": "tres"
+},
+{
+"n": "Rodolfo Silva Gonzalez",
+"c": "San Felipe",
+"p": 3,
+"t": 3,
+"g": "tres"
+},
+{
+"n": "Sergio Patricio Aguilo Melo",
+"c": "Talca",
+"p": 3,
+"t": 5,
+"g": "tres"
+},
+{
+"n": "Lucero Isabel Callpa Flores",
+"c": "Tamarugal",
+"p": 3,
+"t": 3,
+"g": "tres"
+},
+{
+"n": "Felipe Armando Lopez Palma",
+"c": "Valdivia",
+"p": 3,
+"t": 9,
+"g": "tres"
+},
+{
+"n": "Juan Carlos Farias Silva",
+"c": "Valdivia",
+"p": 3,
+"t": 5,
+"g": "tres"
+},
+{
+"n": "Catalina Maria Thauby Krebs",
+"c": "Valparaíso I",
+"p": 3,
+"t": 5,
+"g": "tres"
+},
+{
+"n": "Paulina Yañez Gula",
+"c": "Valparaíso II",
+"p": 3,
+"t": 3,
+"g": "tres"
+},
+{
+"n": "Cristian Medina Cea",
+"c": "Arauco",
+"p": 4,
+"t": 4,
+"g": "atras"
+},
+{
+"n": "Carlos Jorge Ojeda Murillo",
+"c": "Arica",
+"p": 7,
+"t": 11,
+"g": "atras"
+},
+{
+"n": "Cristian Godofredo Villanueva Rosales",
+"c": "Arica",
+"p": 8,
+"t": 9,
+"g": "atras"
+},
+{
+"n": "Denisse Andrea Morales Flores",
+"c": "Arica",
+"p": 4,
+"t": 9,
+"g": "atras"
+},
+{
+"n": "Lin-kiu Odila Ly Fumey",
+"c": "Arica",
+"p": 7,
+"t": 10,
+"g": "atras"
+},
+{
+"n": "Juan Carlos Medina Martinez",
+"c": "Biobío",
+"p": 4,
+"t": 6,
+"g": "atras"
+},
+{
+"n": "Jacqueline Andrea Jorquera Reinoso",
+"c": "Cachapoal II",
+"p": 5,
+"t": 8,
+"g": "atras"
+},
+{
+"n": "Freddy Gallardo Pacheco",
+"c": "Chiloé",
+"p": 4,
+"t": 4,
+"g": "atras"
+},
+{
+"n": "Juan Jalet Hisi Espinoza",
+"c": "Choapa",
+"p": 4,
+"t": 4,
+"g": "atras"
+},
+{
+"n": "Gerardo Contreras Jorquera",
+"c": "Colchagua",
+"p": 4,
+"t": 4,
+"g": "atras"
+},
+{
+"n": "Jaime Peñailillo Garrido",
+"c": "Concepción I",
+"p": 6,
+"t": 6,
+"g": "atras"
+},
+{
+"n": "Francisco Javier Reyes Aguayo",
+"c": "Concepción III",
+"p": 4,
+"t": 6,
+"g": "atras"
+},
+{
+"n": "Felipe Alberto Fuentes Zumaran",
+"c": "Copiapó",
+"p": 5,
+"t": 7,
+"g": "atras"
+},
+{
+"n": "Fernando Ghiglino Pizarro",
+"c": "Copiapó",
+"p": 4,
+"t": 8,
+"g": "atras"
+},
+{
+"n": "Emilio Cristian Bianchi Cañas",
+"c": "Copiapó",
+"p": 8,
+"t": 8,
+"g": "atras"
+},
+{
+"n": "Carlos Chandia Bravo",
+"c": "Diguillín",
+"p": 5,
+"t": 5,
+"g": "atras"
+},
+{
+"n": "Valeria Patricia Chacana Alarcon",
+"c": "Elqui",
+"p": 5,
+"t": 8,
+"g": "atras"
+},
+{
+"n": "Belen Auger Julien",
+"c": "Elqui",
+"p": 4,
+"t": 6,
+"g": "atras"
+},
+{
+"n": "Lautaro Enrique Lobos Lara",
+"c": "Iquique",
+"p": 6,
+"t": 11,
+"g": "atras"
+},
+{
+"n": "Anally Patricia Ferreira Herrera",
+"c": "Iquique",
+"p": 4,
+"t": 10,
+"g": "atras"
+},
+{
+"n": "Francisco Lincheo Torrejon",
+"c": "Iquique",
+"p": 4,
+"t": 9,
+"g": "atras"
+},
+{
+"n": "Pablo Eduardo Gutierrez Pareja",
+"c": "Linares",
+"p": 5,
+"t": 5,
+"g": "atras"
+},
+{
+"n": "Ismael Fuentes Castro",
+"c": "Linares",
+"p": 4,
+"t": 4,
+"g": "atras"
+},
+{
+"n": "Luis Becerra Vargas",
+"c": "Llanquihue",
+"p": 4,
+"t": 7,
+"g": "atras"
+},
+{
+"n": "Yasna Nicole Vasquez Vidal",
+"c": "Llanquihue",
+"p": 4,
+"t": 5,
+"g": "atras"
+},
+{
+"n": "Emmanuel Olfos Vargas",
+"c": "Marga Marga",
+"p": 4,
+"t": 4,
+"g": "atras"
+},
+{
+"n": "Sergio Andres Morales Mendez",
+"c": "Santiago V",
+"p": 4,
+"t": 4,
+"g": "atras"
+},
+{
+"n": "Mario Schmeisser Muñoz",
+"c": "Valdivia",
+"p": 4,
+"t": 9,
+"g": "atras"
+}
+]

@@ -1,0 +1,65 @@
+[
+ {
+  "titulo": "Ganaron desde abajo, y ninguno era un desconocido",
+  "fichas": [
+   {
+    "nombre": "Freddy Gallardo Pacheco",
+    "partido": "Independientes",
+    "circunscripcion": "Chiloé",
+    "lista": "V",
+    "posicion": 4,
+    "tamano": 4,
+    "votos": 8912,
+    "pct": 52.7,
+    "gasto": 0,
+    "cuenta": "Rechaza",
+    "electo": true,
+    "texto": "Iba último entre cuatro nombres y se llevó más de la mitad de los votos de su lista. La que iba primera sacó 5.250 y no salió. En Quellón lo conocen hace décadas: locutor de radio por más de 35 años, concejal por cuatro períodos y folclorista, al que en los escenarios presentan como “Colivoro”. Cuando salió electo le contó a La Estrella de Chiloé que estaba eufórico: había ganado con una campaña casi imperceptible. Al parecer no la necesitaba.",
+    "gasto_texto": "No declaró",
+    "gasto_pie": "cuenta rechazada por el Servel"
+   },
+   {
+    "nombre": "Valeria Patricia Chacana Alarcón",
+    "partido": "Partido Comunista de Chile",
+    "circunscripcion": "Elqui",
+    "lista": "C",
+    "posicion": 5,
+    "tamano": 8,
+    "votos": 13539,
+    "pct": 47.0,
+    "gasto": 3174928,
+    "cuenta": "Aprueba",
+    "electo": true,
+    "texto": "Desde la mitad de la papeleta obtuvo casi la mitad de todos los votos de su lista: 13.539, contra los 3.250 de la que iba primera, que no salió. Profesora de historia y geografía, tenía 26 años al asumir, pero llevaba rato en la política de la región: fue dirigenta estudiantil en la federación de secundarios de Coquimbo y en la coordinadora nacional, trabajó como asesora en la Cámara de Diputados y en el Senado, y en mayo de 2023 ya había estado en una papeleta regional como candidata a consejera constitucional."
+   },
+   {
+    "nombre": "Jaime Peñailillo Garrido",
+    "partido": "Independientes",
+    "circunscripcion": "Concepción I",
+    "lista": "N",
+    "posicion": 6,
+    "tamano": 6,
+    "votos": 5673,
+    "pct": 34.0,
+    "gasto": 7490513,
+    "cuenta": "Rechaza",
+    "electo": true,
+    "texto": "Último entre seis nombres, y aun así el más votado de su lista: 5.673 votos contra los 3.056 del que la encabezaba. No llegaba de la nada: fue concejal de Hualpén en tres períodos seguidos, desde 2004, y en noviembre de 2019 entró al consejo regional del Biobío a llenar una vacante, sin pasar por las urnas. En 2024 lo eligieron los votos."
+   },
+   {
+    "nombre": "Carlos Jorge Ojeda Murillo",
+    "partido": "Partido Humanista",
+    "circunscripcion": "Arica",
+    "lista": "B",
+    "posicion": 7,
+    "tamano": 11,
+    "votos": 1302,
+    "pct": 17.0,
+    "gasto": 6996546,
+    "cuenta": "Aprueba con observaciones",
+    "electo": true,
+    "texto": "Iba séptimo entre once y fue el más votado de su lista: 1.302 votos, casi el triple de los 450 del que la encabezaba. En Arica le dicen “Profe Ojeda” y también “el hombre del megáfono”. Profesor de artes visuales titulado en 1981, fundador del Partido Humanista en la región y candidato a concejal en 2008 y en 2016. Fue dirigente del Colegio de Profesores, regional y nacional, hasta el año mismo de la elección."
+   }
+  ]
+ }
+]

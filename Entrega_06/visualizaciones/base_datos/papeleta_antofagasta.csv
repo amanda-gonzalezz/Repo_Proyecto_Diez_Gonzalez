@@ -1,0 +1,86 @@
+letra_lista,pacto,numero_papeleta,nombre,partido,posicion_lista,tamano_lista,sexo,electo
+C,Todas y Todos Por Chile,100,Victor Eduardo Guzman Rojas,Partido Comunista de Chile,1,7,H,1
+C,Todas y Todos Por Chile,101,Roberto Julio Perez Armijo,Partido Comunista de Chile,2,7,H,0
+C,Todas y Todos Por Chile,102,Mariela Alejandra Damke Contreras,Independientes,3,7,M,0
+C,Todas y Todos Por Chile,103,Felipe Alberto Cuevas Pacheco,Independientes,4,7,H,0
+C,Todas y Todos Por Chile,104,Paola Antileo Pino,Partido Acción Humanista,5,7,M,0
+C,Todas y Todos Por Chile,105,Katica Torrejon Gonzalez,Independientes,6,7,M,0
+C,Todas y Todos Por Chile,106,Luis Lazcano Torres,Independientes,7,7,H,0
+F,Partido Social Cristiano e Independientes,107,Duzanka Flores Rojas,Partido Social Cristiano,1,5,M,1
+F,Partido Social Cristiano e Independientes,108,Karla Andrea Perez Vega,Partido Social Cristiano,2,5,M,0
+F,Partido Social Cristiano e Independientes,109,Gino Montecinos Donoso,Partido Social Cristiano,3,5,H,0
+F,Partido Social Cristiano e Independientes,110,Solange Lizette Cortes Choque,Independientes,4,5,M,0
+F,Partido Social Cristiano e Independientes,111,Enrique Alberto Leon Gonzalez,Independientes,5,5,H,0
+I,Chile Vamos Renovacion Nacional - Independientes,112,Sebastian Hidalgo Jimenez,Renovacion Nacional,1,5,H,0
+I,Chile Vamos Renovacion Nacional - Independientes,113,Jorge Lawrence Santibañez,Renovacion Nacional,2,5,H,0
+I,Chile Vamos Renovacion Nacional - Independientes,114,Cristian Burgos Morales,Independientes,3,5,H,0
+I,Chile Vamos Renovacion Nacional - Independientes,115,Veronica Molina Mundaca,Independientes,4,5,M,0
+I,Chile Vamos Renovacion Nacional - Independientes,116,David Lambert Cavieres,Independientes,5,5,H,0
+L,Tu Region Radical,117,Marcelo Encina Muñoz,Partido Radical de Chile,1,8,H,0
+L,Tu Region Radical,118,Omar Antonio Quiroz Lobos,Partido Radical de Chile,2,8,H,0
+L,Tu Region Radical,119,Juan Antonio Cordova Miranda,Partido Radical de Chile,3,8,H,0
+L,Tu Region Radical,120,Hugo Rocha Caceres,Partido Radical de Chile,4,8,H,0
+L,Tu Region Radical,121,Roberto Gustavo Peralta Aceituno,Independientes,5,8,H,0
+L,Tu Region Radical,122,Janett Shirley Guerra Aburto,Independientes,6,8,M,0
+L,Tu Region Radical,123,Dennyse Alejandra Orquera Portilla,Independientes,7,8,M,0
+L,Tu Region Radical,124,Patricio Alberto Silva Navea,Independientes,8,8,H,0
+M,Regiones Verdes Liberales,125,Manuel Angel Leyton Romo,Federacion Regionalista Verde Social,1,7,H,0
+M,Regiones Verdes Liberales,126,Danahe Francia Andrea Rojas Mamani,Federacion Regionalista Verde Social,2,7,M,0
+M,Regiones Verdes Liberales,127,Mario Orlando Cortes Cruz,Federacion Regionalista Verde Social,3,7,H,0
+M,Regiones Verdes Liberales,128,Pedro Alberto Herrera Ledesma,Federacion Regionalista Verde Social,4,7,H,0
+M,Regiones Verdes Liberales,129,Maria Elena Curihuinca Curimil,Partido Liberal de Chile,5,7,M,0
+M,Regiones Verdes Liberales,130,Elena del Carmen Martinez Rojas,Independientes,6,7,M,0
+M,Regiones Verdes Liberales,131,Marco Said Tala Pinto,Independientes,7,7,H,0
+N,Lo Mejor Para Chile,132,Andrea Merino Diaz,Partido Socialista de Chile,1,8,M,1
+N,Lo Mejor Para Chile,133,Wilson Diaz Vasquez,Partido Socialista de Chile,2,8,H,0
+N,Lo Mejor Para Chile,134,Luis Alberto Nuñez Cartagena,Partido Socialista de Chile,3,8,H,0
+N,Lo Mejor Para Chile,135,Manuel Robles Valencia,Independientes,4,8,H,0
+N,Lo Mejor Para Chile,136,Lila Elena Vergara Picon,Partido Por la Democracia,5,8,M,0
+N,Lo Mejor Para Chile,137,John Fred Ramos Moya,Partido Por la Democracia,6,8,H,0
+N,Lo Mejor Para Chile,138,Rosa Elvira Arevalo Zepeda,Independientes,7,8,M,0
+N,Lo Mejor Para Chile,139,Diela Maria Alvarez Ortega,Independientes,8,8,M,0
+P,Partido de la Gente e Independientes,140,Paula Celis Sierralta,Partido de la Gente,1,4,M,1
+P,Partido de la Gente e Independientes,141,Luis Ramos Bustos,Partido de la Gente,2,4,H,0
+P,Partido de la Gente e Independientes,142,Vilma de Lourdes Esquivel Cespedes,Partido de la Gente,3,4,M,0
+P,Partido de la Gente e Independientes,143,Jose Aqueda Muñoz,Partido de la Gente,4,4,H,0
+Q,Por Un Chile Mejor,144,Ivo Osman Rojas Berrios,Partido Democrata Cristiano,1,7,H,0
+Q,Por Un Chile Mejor,145,Margarita Ivonne Montecino Cortez,Partido Democrata Cristiano,2,7,M,0
+Q,Por Un Chile Mejor,146,Farouk Omar Amado Zuloaga,Partido Democrata Cristiano,3,7,H,0
+Q,Por Un Chile Mejor,147,Alicia del Carmen Valencia Valencia,Partido Democrata Cristiano,4,7,M,0
+Q,Por Un Chile Mejor,148,Andrea Contreras Garay,Independientes,5,7,M,0
+Q,Por Un Chile Mejor,149,Marjorie Solange Mendez Velasquez,Independientes,6,7,M,0
+Q,Por Un Chile Mejor,150,Santiago Eduardo Trujillo Montaño,Independientes,7,7,H,0
+R,Centro Democratico,151,Alex Hernan Kong Cortes,Partido Democratas Chile,1,8,H,0
+R,Centro Democratico,152,Marcelo Rocha Muñoz,Independientes,2,8,H,0
+R,Centro Democratico,153,Marianela Soledad Armijo Rivera,Independientes,3,8,M,0
+R,Centro Democratico,154,Mario Francisco Veliz Briones,Independientes,4,8,H,0
+R,Centro Democratico,155,Maria Esther del Barrio Cortez,Independientes,5,8,M,0
+R,Centro Democratico,156,Jose Eusebio Rivas Flores,Independientes,6,8,H,0
+R,Centro Democratico,157,Neil O Bryams Meza Espinoza,Independientes,7,8,H,0
+R,Centro Democratico,158,Osvaldo Francisco Sotgiu Quijada,Independientes,8,8,H,0
+S,Frente Amplio,159,Paula Valeria Orellana Uribe,Frente Amplio,1,7,M,1
+S,Frente Amplio,160,Alvaro Ivan Patricio Contreras Reinoso,Frente Amplio,2,7,H,0
+S,Frente Amplio,161,Cesar Vittorio Trabucco Swaneck,Frente Amplio,3,7,H,0
+S,Frente Amplio,162,Esteban Patricio Perez Garcia,Frente Amplio,4,7,H,0
+S,Frente Amplio,163,Kim-lan Cristi Alliu Moscopulos,Frente Amplio,5,7,M,0
+S,Frente Amplio,164,Astolfo Luis Ojeda Fuentealba,Frente Amplio,6,7,H,0
+S,Frente Amplio,165,Pamela Isabel Lara Romero,Frente Amplio,7,7,M,0
+V,Chile Vamos Udi - Independientes,166,Gonzalo Santolaya Goicovic,Union Democrata Independiente,1,6,H,1
+V,Chile Vamos Udi - Independientes,167,Dagoberto Tilleria Velasquez,Union Democrata Independiente,2,6,H,0
+V,Chile Vamos Udi - Independientes,168,Luis Larrea Araya,Union Democrata Independiente,3,6,H,0
+V,Chile Vamos Udi - Independientes,169,Jose Miguel Pinochet Roco,Union Democrata Independiente,4,6,H,0
+V,Chile Vamos Udi - Independientes,170,Juan Pablo Rivera Rosales,Independientes,5,6,H,0
+V,Chile Vamos Udi - Independientes,171,Rony Acosta Yañez,Independientes,6,6,H,0
+W,Chile Vamos Evopoli - Independientes,172,Sindy Tessa Gonzalez Salini,Evolucion Politica,1,7,M,0
+W,Chile Vamos Evopoli - Independientes,173,Erik Eliot Escrich Carvajal,Evolucion Politica,2,7,H,0
+W,Chile Vamos Evopoli - Independientes,174,Jonathan Alejandro Vergara Araya,Evolucion Politica,3,7,H,0
+W,Chile Vamos Evopoli - Independientes,175,Paulo Javier Villegas Diaz,Evolucion Politica,4,7,H,0
+W,Chile Vamos Evopoli - Independientes,176,Valentina Paz Fernandez Macchiavello,Independientes,5,7,M,0
+W,Chile Vamos Evopoli - Independientes,177,Danilo Fernando Orellana Suarez,Independientes,6,7,H,0
+W,Chile Vamos Evopoli - Independientes,178,Mauricio Hernan Zepeda Zepeda,Independientes,7,7,H,0
+Y,Republicanos e Independientes,179,Yasna Celia Meneses Gonzalez,Partido Republicano de Chile,1,6,M,1
+Y,Republicanos e Independientes,180,Alejandro Rodrigo Cifuentes Mancilla,Partido Republicano de Chile,2,6,H,1
+Y,Republicanos e Independientes,181,Juan Alberto Santis Contreras,Partido Republicano de Chile,3,6,H,0
+Y,Republicanos e Independientes,182,Patricio Manuel Maldonado Lavado,Partido Republicano de Chile,4,6,H,0
+Y,Republicanos e Independientes,183,Ruben Fernando Colque Condori,Partido Republicano de Chile,5,6,H,0
+Y,Republicanos e Independientes,184,Edgardo Ronny Arias Montenegro,Independientes,6,6,H,0

@@ -1,0 +1,67 @@
+orden_norte_sur,region,circunscripcion,consejeros
+1,Arica y Parinacota,Arica,11
+1,Arica y Parinacota,Parinacota,3
+2,Tarapacá,Iquique,11
+2,Tarapacá,Tamarugal,3
+3,Antofagasta,Antofagasta,8
+3,Antofagasta,El Loa,5
+3,Antofagasta,Tocopilla,3
+4,Atacama,Chañaral,2
+4,Atacama,Copiapó,8
+4,Atacama,Huasco,4
+5,Coquimbo,Choapa,4
+5,Coquimbo,Elqui,8
+5,Coquimbo,Limarí,4
+6,Valparaíso,Isla de Pascua,2
+6,Valparaíso,Los Andes,2
+6,Valparaíso,Marga Marga,4
+6,Valparaíso,Petorca,2
+6,Valparaíso,Quillota,3
+6,Valparaíso,San Antonio,3
+6,Valparaíso,San Felipe,3
+6,Valparaíso,Valparaíso I,5
+6,Valparaíso,Valparaíso II,4
+7,Metropolitana,Chacabuco,2
+7,Metropolitana,Cordillera,3
+7,Metropolitana,Maipo,3
+7,Metropolitana,Melipilla,2
+7,Metropolitana,Santiago I,3
+7,Metropolitana,Santiago II,4
+7,Metropolitana,Santiago III,3
+7,Metropolitana,Santiago IV,4
+7,Metropolitana,Santiago V,4
+7,Metropolitana,Santiago VI,4
+7,Metropolitana,Talagante,2
+8,O'Higgins,Cachapoal I,5
+8,O'Higgins,Cachapoal II,8
+8,O'Higgins,Cardenal Caro,2
+8,O'Higgins,Colchagua,5
+9,Maule,Cauquenes,2
+9,Maule,Curicó,6
+9,Maule,Linares,5
+9,Maule,Talca,7
+10,Ñuble,Diguillín,8
+10,Ñuble,Itata,4
+10,Ñuble,Punilla,4
+11,Biobío,Arauco,4
+11,Biobío,Biobío,6
+11,Biobío,Concepción I,6
+11,Biobío,Concepción II,6
+11,Biobío,Concepción III,6
+12,La Araucanía,Cautín I,7
+12,La Araucanía,Cautín II,8
+12,La Araucanía,Malleco,5
+13,Los Ríos,Ranco,5
+13,Los Ríos,Valdivia,9
+14,Los Lagos,Chiloé,4
+14,Los Lagos,Llanquihue,8
+14,Los Lagos,Osorno,6
+14,Los Lagos,Palena,2
+15,Aysén,Aisén,4
+15,Aysén,Capitán Prat,2
+15,Aysén,Coyhaique,6
+15,Aysén,General Carrera,2
+16,Magallanes,Antártica Chilena,2
+16,Magallanes,Magallanes,7
+16,Magallanes,Tierra del Fuego,2
+16,Magallanes,Última Esperanza,3
