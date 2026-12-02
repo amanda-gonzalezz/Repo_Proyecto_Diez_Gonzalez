@@ -955,7 +955,12 @@ function entradaDeBloques() {
   document.documentElement.classList.add('js-anim');
   bloques.forEach((el) => el.classList.add('revelar'));
 
+  // El observador avisa del estado de cada bloque apenas se le encarga, esté
+  // o no en pantalla. Que haya avisado alguna vez es la señal de que funciona.
+  let contesto = false;
+
   const ojo = new IntersectionObserver((entradas) => {
+    contesto = true;
     entradas.forEach((e) => {
       if (!e.isIntersecting) return;
       e.target.classList.add('a-la-vista');
@@ -964,11 +969,17 @@ function entradaDeBloques() {
   }, {threshold: 0.08, rootMargin: '0px 0px -6% 0px'});
   bloques.forEach((el) => ojo.observe(el));
 
-  // Red de seguridad: si a los tres segundos no se mostró nada, el observador
-  // no está funcionando en este navegador. Sacamos el efecto y queda todo
+  // Red de seguridad: si a los tres segundos el observador no ha contestado
+  // nada, no funciona en este navegador. Sacamos el efecto y queda todo
   // visible. Vale más un reportaje sin animación que un reportaje en blanco.
+  //
+  // Lo que miramos es si contestó, no si algún bloque ya se mostró. Antes
+  // mirábamos lo segundo, y eso rompía la página entera para quien se quedaba
+  // mirando la papeleta más de tres segundos: como el primer capítulo todavía
+  // no había entrado en pantalla, la red creía que el observador estaba roto
+  // y apagaba todas las animaciones del reportaje de una vez.
   setTimeout(() => {
-    if (!document.querySelector('.revelar.a-la-vista')) {
+    if (!contesto) {
       document.documentElement.classList.remove('js-anim');
       console.warn('La entrada de bloques no funcionó: se muestra todo sin animación.');
     }
