@@ -1,0 +1,688 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Primero en la lista, primero en el cargo | El orden de la papeleta en la elección de consejeros regionales 2024</title>
+<meta name="description" content="En 2024, siete de cada diez listas de consejeros regionales las ganó el candidato que su partido puso primero. La ley no le da ninguna ventaja por estar ahí." />
+<meta name="author" content="Fernanda Diez y Amanda González, COM-208, Pontificia Universidad Católica de Chile" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/estilo.css" />
+<script src="https://cdn.jsdelivr.net/npm/vega@5"></script>
+<script src="https://cdn.jsdelivr.net/npm/vega-lite@5"></script>
+<script src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23F2EFE6'/%3E%3Crect x='7' y='7' width='18' height='18' fill='none' stroke='%2314110F' stroke-width='3'/%3E%3Crect x='14' y='3' width='4' height='26' fill='%232340D8' transform='rotate(8 16 16)'/%3E%3C/svg%3E" />
+</head>
+<body>
+
+<header class="barra">
+  <span class="barra-marca"><span class="casilla"></span><span class="barra-titulo">Primero en la lista</span></span>
+  <button class="barra-sonido" id="sonido" type="button" aria-pressed="true">Sonido ●</button>
+  <nav class="barra-nav" id="barra-nav" aria-label="Secciones del reportaje">
+    <a class="barra-paso" href="#cap-papeleta">Papeleta</a>
+    <a class="barra-paso" href="#cap-origen">Origen</a>
+    <a class="barra-paso" href="#cap-2">Recuento</a>
+    <a class="barra-paso" href="#cap-3">Sorteo</a>
+    <a class="barra-paso" href="#cap-4">Listas</a>
+    <a class="barra-paso" href="#cap-5">Duelos</a>
+    <a class="barra-paso" href="#cap-6">Reelección</a>
+    <a class="barra-paso" href="#cap-7">Casos</a>
+    <a class="barra-paso" href="#cap-8">Reflexiones</a>
+    <a class="barra-paso" href="#cap-9">Método</a>
+  </nav>
+  <div class="avance" id="avance"></div>
+</header>
+
+<!-- ===================================================== 1 · LA PAPELETA -->
+<section class="pantalla-papeleta" id="cap-papeleta">
+  <p class="entrada">Pongámonos en situación un momento. Es sábado 26 de octubre de 2024, vives en
+     Antofagasta y te toca votar. Ya marcaste alcalde, concejales y gobernador regional. Queda la cuarta
+     papeleta, la de consejeros regionales: la verde.</p>
+
+  <p class="entrada">Los consejeros regionales aprueban el presupuesto de su
+     región y sus planes de desarrollo: deciden qué obras se hacen y cuáles no. Son
+     <span data-cifra="electos_total" data-formato="entero">302</span> cargos en todo el país y se
+     renuevan cada cuatro años. Se votan el mismo día que alcaldes, concejales y gobernadores, en una cuarta
+     papeleta, y en circunscripciones que agrupan varias comunas.</p>
+
+  <p class="entrada">En 2024 hubo <span data-cifra="papeletas_total" data-formato="entero">66</span>
+     papeletas distintas, una por circunscripción, y casi todas vienen cargadas de nombres: en promedio
+     <span data-cifra="nombres_promedio" data-formato="entero">38</span>, y la más larga, la de Arica, trae
+     <span data-cifra="nombres_max" data-formato="entero">125</span>. Esta, la de Antofagasta, trae
+     <span data-cifra="anto_candidatos" data-formato="entero">85</span>, y lo más probable es que no
+     conozcas a ninguno.</p>
+
+  <p class="instruccion"><strong>¡Elige uno igual!</strong>
+     Papeleta real de la circunscripción de Antofagasta, octubre de 2024.
+     <span class="cedula">Cédula verde</span></p>
+
+  <div class="papeleta" id="papeleta" aria-label="Papeleta de consejeros regionales de Antofagasta, 2024"></div>
+
+  <p class="papeleta-pie">
+    <span data-cifra="anto_candidatos" data-formato="entero">85</span> candidatos ·
+    <span data-cifra="anto_listas" data-formato="entero">13</span> listas ·
+    <span data-cifra="anto_cupos" data-formato="entero">8</span> cupos
+  </p>
+
+  <div class="revelacion" id="revelacion" hidden>
+    <p class="revelacion-linea" id="revelacion-linea"></p>
+    <button class="boton" id="boton-electos">Muestra quiénes salieron electos</button>
+  </div>
+
+  <div class="remate" id="remate" hidden>
+    <h2>¿Viste <em>dónde</em> se encendieron?</h2>
+    <p>Los ocho salieron de la misma parte de la papeleta: arriba.
+       Siete eran <strong>el primer nombre</strong> de su lista. El octavo era el segundo.</p>
+    <p class="pase">Pero una papeleta no prueba nada.<br />
+       <strong>¡Vamos a ver las del resto del país!</strong></p>
+  </div>
+</section>
+
+<!-- ========================================================= LA PORTADA -->
+<section class="portada banda banda-tinta banda-lapices" id="cap-portada">
+  <div class="envoltura">
+  <p class="bienvenida">Bienvenido al reportaje&hellip;</p>
+  <h1>Primero en la lista,<span class="l2">primero en el cargo</span></h1>
+  <p class="bajada">
+    En 2024, <span data-cifra="candidaturas_total" data-formato="entero">2.515</span> personas se postularon
+    a los consejos regionales. Las que iban primeras en su lista les ganaron a sus propios compañeros
+    siete veces de cada diez.
+  </p>
+  <p class="firma">Fernanda Diez y Amanda González · COM-208 · Pontificia Universidad Católica de Chile</p>
+  </div>
+</section>
+
+<!-- ======================================== DE DÓNDE SALIÓ ESTO -->
+<section class="banda"><article class="capitulo" id="cap-origen">
+  <span class="capitulo-num" aria-hidden="true">1</span>
+  <p class="numero">Capítulo 1</p>
+  <h2>De dónde salió esta pregunta</h2>
+  <p>Todo esto empezó con un paper. En 2018, <strong>Mauricio Morales Quiroga y Ariel Becerra</strong>
+     publicaron en la revista <a href="https://revistas.uniandes.edu.co/index.php/colombia-int/article/view/2878"
+     rel="noopener"><em>Colombia Internacional</em></a> un estudio sobre las municipales chilenas de 2008 y
+     2012, y encontraron algo raro: <strong>el primer nombre de cada lista salía mejor parado que sus
+     compañeros</strong>, una y otra vez.</p>
+
+  <p class="golpe">No era magia ni carisma. <em>Era el lugar.</em></p>
+
+  <p>El fenómeno tiene nombre propio en la literatura: <strong><em>ballot position effect</em></strong>, o en
+     español, el efecto de la posición en la papeleta. Lo que establece es que el lugar mueve votos por sí
+     mismo: el mismo candidato, con la misma campaña y el mismo partido, saca más arriba que abajo. Está
+     medido en miles de elecciones afuera, sobre todo en países donde el orden de los candidatos se
+     sortea. No es una sospecha ni una impresión: es un efecto real.
+     En Chile apenas se ha mirado.</p>
+
+  <p>Nos quedamos pensando en eso. Así que tomamos la misma pregunta e hicimos el ejercicio en la papeleta
+     que acabas de ver: la elección de consejeros regionales del 26 y 27 de octubre de 2024, con sus
+     <span data-cifra="candidaturas_total" data-formato="entero">2.515</span> candidaturas.
+     <span class="destacado">Encontramos algo interesante.</span> Y queremos que lo descubras con nosotras.</p>
+
+  <p class="antesala">Vamos.</p>
+</article></section>
+
+<main>
+
+<!-- ======================================== 2 · QUÉ ACABAS DE HACER -->
+<section class="banda banda-papel2 banda-marcas"><article class="capitulo" id="cap-2">
+  <span class="capitulo-num" aria-hidden="true">2</span>
+  <p class="numero">Capítulo 2</p>
+  <h2>¿Cómo se cuentan los votos de esa papeleta?</h2>
+  <p class="sumario">Dos reglas deciden quién sale electo.</p>
+
+  <p>Antes de poder contar nada tuvimos que entender esto nosotras, y nos demoró más de lo que
+     esper&aacute;bamos.</p>
+
+  <p>Para esta elección Chile está dividido en
+     <span data-cifra="circunscripciones" data-formato="entero">66</span> zonas, que se llaman
+     circunscripciones, y cada una tiene un número fijo de asientos en el consejo de su región: las más
+     chicas eligen 2 consejeros y las más grandes, 11.</p>
+
+  <figure class="grafico con-globo revelar">
+    <p class="mapa-rotulo">Las 66 circunscripciones, de Arica a la Antártica</p>
+    <p class="mapa-pista">Pasa el cursor por una casilla para ver cuál es.</p>
+    <div class="mapa" id="mapa66"></div>
+    <figcaption>
+      <p><strong>Cómo se lee:</strong> una casilla por circunscripción y el número de adentro es cuántos
+         consejeros elige, mientras más oscura más elige. No es un mapa a escala: las regiones van de
+         norte a sur, pero las casillas miden todas lo mismo.</p>
+      <p class="fuente">66 circunscripciones y 302 consejeros en 16 regiones. Servel: resultados de
+         consejeros regionales 2024.</p>
+    </figcaption>
+  </figure>
+
+  <p>Lo primero que hace el recuento es repartir esos asientos entre las listas, y para eso suma los
+     votos de todos los candidatos de cada una. Una lista con hartos votos repartidos entre varios de sus
+     candidatos puede ganar más asientos que otra que los concentra casi todos en uno.</p>
+
+  <p>Después decide qué candidatos de cada lista ocupan esos asientos: si la lista ganó dos, se los
+     quedan sus dos candidatos más votados; si ganó uno, su candidato más votado.</p>
+
+  <p class="golpe">En resumen: lo que decide si un candidato sale electo no es cuántos votos obtuvo,
+     sino <em>cuántos obtuvo comparado con sus compañeros de lista.</em></p>
+
+  <p>Por eso el candidato que marcaste no competía contra los 85 de la hoja, sino contra los de su
+     mismo recuadro.</p>
+</article></section>
+
+<!-- ======================================== 3 · QUIÉN DECIDE EL ORDEN -->
+<section class="banda banda-azul"><article class="capitulo" id="cap-3">
+  <span class="capitulo-num" aria-hidden="true">3</span>
+  <p class="numero">Capítulo 3</p>
+  <h2>Quién decide el orden</h2>
+  <p class="sumario">En una papeleta hay dos órdenes, y se deciden en dos lugares distintos.</p>
+
+  <p>Cuál lista va arriba y cuál abajo sale de un sorteo: es azar puro. En la papeleta que acabas de ver,
+     ese sorteo dejó arriba a&nbsp;la&nbsp;lista&nbsp;C.</p>
+
+  <p>El orden de los nombres dentro de cada lista lo decide el partido o el pacto cuando inscribe a sus
+     candidatos. Es una decisión interna, cada partido la toma a su manera y no se publica.
+     <strong><span class="destacado">Y ese lugar asignado no entrega ningún derecho.</span></strong></p>
+
+  <p class="antesala">Peeeero...</p>
+
+  <blockquote class="pregunta-central">
+    ¿Recibe más votos un candidato por aparecer primero, aunque la ley no le dé ninguna ventaja por estar ahí?
+  </blockquote>
+</article></section>
+
+<!-- ======================================== 4 · EL HALLAZGO -->
+<section class="banda"><article class="capitulo" id="cap-4">
+  <span class="capitulo-num" aria-hidden="true">4</span>
+  <p class="numero">Capítulo 4</p>
+  <h2>Siete de cada diez listas las <span class="coronado">gana<span class="corona" aria-hidden="true"><svg viewBox="0 0 48 32"><path d="M4 28h40l3-20-11 8-12-14-12 14-11-8z"/></svg></span></span> el de arriba</h2>
+  <p class="nota-diario">Acá empieza lo nuestro.</p>
+
+  <p>Con los resultados oficiales del Servel tomamos las
+     <span data-cifra="muestra_listas" data-formato="entero">435</span> listas que llevaban tres nombres o
+     más, que reúnen <span data-cifra="muestra_candidaturas" data-formato="entero">2.091</span>
+     candidaturas, porque son las que permiten comparar al primero de la lista con sus propios
+     compañeros.</p>
+
+  <p>En <strong><span data-cifra="listas_donde_gano_el_primero" data-formato="entero">302</span> de esas
+     435 listas</strong> el más votado fue el que iba primero. Es el
+     <strong><span data-cifra="pct_listas_donde_gano_el_primero" data-formato="pct0">69</span>%</strong>:
+     <span class="destacado">casi siete de cada diez listas del país</span>.</p>
+
+  <h3>¿Es mucho un 69%?</h3>
+
+  <p>Una cifra sola no prueba nada, así que hay que construir el punto de comparación. El supuesto es este:
+     <strong>si el orden no influyera, el más votado de una lista podría ser cualquiera de sus integrantes,
+     con la misma probabilidad para todos.</strong></p>
+
+  <p>Un ejemplo. Con ese supuesto, en una lista de tres nombres el primero ganaría una de cada tres veces: un 33%. En una
+     de diez, una de cada diez: un 10%. Mientras más larga la lista, menos probable que gane el de arriba por
+     puro azar.</p>
+
+  <p>Nuestras 435 listas tienen tamaños distintos: 138 llevan tres nombres, 104 llevan cuatro, y así hasta
+     once. Sacamos esa probabilidad en cada lista por separado y después las promediamos. Da
+     <strong><span data-cifra="pct_esperado_por_azar" data-formato="pct0">24</span>%</strong>, que en estas
+     435 listas son unas <strong><span data-cifra="listas_esperadas_azar"
+     data-formato="entero">103</span></strong>.</p>
+
+  <p>Contamos. Y cuando salió el número lo contamos de nuevo, porque no podía ser.</p>
+
+  <p class="golpe">No ganó en 103. ¡¡¡Ganó en <em>302</em>!!! ¿¿¿what???</p>
+
+  <div class="regla">
+    <p class="regla-rotulo">Las <span data-cifra="muestra_listas" data-formato="entero">435</span> listas
+       de tres nombres o más</p>
+
+    <div class="regla-fila">
+      <span class="regla-nombre">Si el orden no influyera</span>
+      <span class="regla-pista">
+        <span class="regla-barra gris" data-barra="pct_esperado_por_azar" style="width:23.7%"></span>
+      </span>
+      <span class="regla-dato"><b><span data-contar data-cifra="pct_esperado_por_azar"
+         data-formato="pct0">24</span>%</b>
+        <span data-cifra="listas_esperadas_azar" data-formato="entero">103</span> listas</span>
+    </div>
+
+    <div class="regla-fila">
+      <span class="regla-nombre">Lo que pasó</span>
+      <span class="regla-pista">
+        <span class="regla-barra azul" data-barra="pct_listas_donde_gano_el_primero"
+              data-corte="pct_esperado_por_azar" style="width:69.4%"></span>
+        <span class="regla-corte" style="left:23.7%" aria-hidden="true"></span>
+      </span>
+      <span class="regla-dato"><b><span data-contar data-cifra="pct_listas_donde_gano_el_primero"
+         data-formato="pct0">69</span>%</b>
+        <span data-cifra="listas_donde_gano_el_primero" data-formato="entero">302</span> listas</span>
+    </div>
+
+    <p class="regla-brecha"><b><span data-cifra="listas_de_mas" data-formato="entero">199</span>
+       de diferencia.</b> El primero ganó casi tres veces más de lo que daría el azar.</p>
+  </div>
+
+  <h3>Las regiones de Chile, una por una</h3>
+
+  <p class="pegado">Queríamos saber si esto ocurre en todo el país o solo en algunas regiones. Y sí: en
+     todo el país.</p>
+
+  <figure class="grafico grafico-chile">
+    <p class="grafico-rotulo">En qué porcentaje de las listas de cada región ganó el que iba primero</p>
+    <div class="grafico-caja" id="vis_04"></div>
+    <figcaption>
+      <p><strong>Cómo se lee:</strong> el largo de la barra es en qué porcentaje de las listas de esa
+         región el más votado fue el que iba primero. La
+         <b>raya negra</b> de cada barra marca lo que daría el azar ahí: cambia un poco de una región a otra,
+         porque depende de cuántos nombres traían sus listas.</p>
+      <p><strong>Qué significa:</strong> ninguna barra se queda corta frente a su raya. En las 16 regiones el
+         primero gana más seguido de lo que daría el azar, y en ninguna pasa lo contrario. En la Metropolitana,
+         que es la región con más listas y por lo tanto la cifra más firme del gráfico, ganó en
+         <span data-cifra="rm_gano_primero" data-formato="entero">56</span> de
+         <span data-cifra="rm_listas" data-formato="entero">69</span>.</p>
+      <p class="fuente">435 listas en 16 regiones. Servel y BCN.</p>
+    </figcaption>
+  </figure>
+
+  <aside class="considerar">
+    <p class="considerar-rotulo">A considerar</p>
+    <p><strong>Ojo con las regiones chicas.</strong> Seis de las 16 tuvieron menos de 20 listas, y ahí cada
+       resultado pesa un montón: dar vuelta dos listas puede mover la cifra de la región más de quince
+       puntos y cambiarla de puesto. Este gráfico sirve para ver que todas quedan por sobre el azar, pero
+       no para decir cuál está primera.</p>
+  </aside>
+
+  <h3>No solo ganan más seguido</h3>
+
+  <p class="pegado">Hasta acá contamos en cuántas listas gana el de arriba, pero no por cuánta diferencia.
+     Y la diferencia es grande. Mira cómo se reparten los votos que recibe una lista:</p>
+
+  <div class="de-cada-diez">
+    <p class="dcd-caso">
+      <span class="dcd-rotulo">De cada 10 votos que recibe una lista&hellip;</span>
+      <span class="dcd-votos" aria-hidden="true"><b></b><b></b><b></b><b></b><s></s><s></s><i></i><i></i><i></i><i></i></span>
+      <span class="dcd-dice"><b class="azul">4 se los lleva el que va primero.</b>
+        <b>2</b> el que va segundo. Los <b>4</b> que quedan se reparten entre todos los demás,
+        que pueden ser hasta nueve personas.</span>
+    </p>
+    <p class="fuente">435 listas. Servel: resultados de consejeros regionales 2024.</p>
+  </div>
+
+  <p>En promedio, el primero de la lista obtiene el
+     <strong><span data-cifra="pct_votos_primero" data-formato="dec1">39,0</span>%</strong> de los votos de
+     su lista y el segundo, <span data-cifra="pct_votos_segundo" data-formato="dec1">19,9</span>%:
+     <span class="destacado">casi el doble para el de arriba.</span> Y mientras más larga la lista, más se
+     nota la diferencia.</p>
+
+  <h3>Y pasa también en las listas de dos nombres</h3>
+
+  <p>Alguien podría decir que esto pasa solo porque las papeletas son enormes: con 85 nombres, como en
+     Antofagasta, el votante se pierde y marca el primero que ve. Para saber si es eso, hay que mirar las listas más cortas que existen,
+     las de dos nombres. Ahí no hay dónde perderse: un nombre arriba, otro abajo, los dos a la vista en la
+     misma línea.</p>
+
+  <div class="lista-dos" aria-label="Ejemplo de una lista de dos nombres en la papeleta">
+    <p class="lista-dos-letra">Lista de dos nombres</p>
+    <button type="button" class="lista-dos-fila" aria-pressed="false">
+      <span class="lista-dos-marca" aria-hidden="true"></span>
+      <span class="lista-dos-nombre">Primer nombre</span>
+      <span class="lista-dos-pct"><b><span data-cifra="dos_pct_primero"
+            data-formato="pct0">75</span>%</b> de las listas</span>
+    </button>
+    <button type="button" class="lista-dos-fila" aria-pressed="false">
+      <span class="lista-dos-marca" aria-hidden="true"></span>
+      <span class="lista-dos-nombre">Segundo nombre</span>
+      <span class="lista-dos-pct"><b><span data-cifra="dos_pct_segundo"
+            data-formato="pct0">25</span>%</b> de las listas</span>
+    </button>
+    <p class="lista-dos-pie">Marca cada uno para ver en qué parte de las
+      <span data-cifra="listas_dos_nombres" data-formato="entero">157</span> listas de dos nombres
+      fue el más votado.</p>
+  </div>
+
+  <p>Y acá el resultado es el mismo.</p>
+
+  <div class="dato-suelto">
+    <p class="dato-cifra"><span data-cifra="dos_gana_primero" data-formato="entero">118</span>
+      <span class="dato-de">de <span data-cifra="listas_dos_nombres" data-formato="entero">157</span></span></p>
+    <p class="dato-txt">listas de dos nombres donde el de arriba fue el más votado. Es un 75%, cuando por azar
+      debería ser la mitad.</p>
+  </div>
+</article></section>
+
+<!-- ======================================== 6 · EL DUELO -->
+<section class="banda banda-tinta banda-plata"><article class="capitulo" id="cap-5">
+  <span class="capitulo-num" aria-hidden="true">5</span>
+  <p class="numero">Capítulo 5</p>
+  <h2>¿Y si arriba van los que gastaron más?</h2>
+
+  <p>Acá nos frenamos. Teníamos el número, pero antes de salir a contarlo había que descartar una
+     explicación mucho más aburrida:
+     <span class="destacado">que&nbsp;el&nbsp;primer lugar no les esté dando esos votos, sino que los
+     partidos estén poniendo arriba a los candidatos que de todas formas los iban a conseguir</span>.</p>
+
+  <p>Tiene sentido, y la forma más concreta de esa explicación es <b class="verde">la plata</b>: el partido pone arriba al
+     candidato que va a hacer la campaña más cara, y esa campaña le trae los votos. Si fuera así,
+     estaríamos midiendo el efecto del gasto y creyendo que es el del orden.</p>
+
+  <p>Eso se puede comprobar, porque el Servel publica cuánto gastó cada candidato en su campaña.</p>
+
+  <p>En <strong>189 de las 435 listas</strong>, el que iba primero fue también el que más gastó. Ahí no hay nada
+     que separar: las dos ventajas le tocaron a la misma persona.</p>
+
+  <p>Las <strong><span data-cifra="duelos" data-formato="entero">246</span> listas restantes</strong> son las
+     útiles, y por una razón concreta: en cada una de ellas el primer lugar y la campaña más cara están en dos
+     personas distintas, que compiten en la misma lista, por los mismos cupos, ante los mismos votantes y el
+     mismo día. Compararlas es comparar el lugar contra la plata, sin nada más en medio.</p>
+
+  <figure class="grafico con-globo">
+    <p class="d246-rotulo">Las <span data-cifra="duelos" data-formato="entero">246</span> listas donde el
+       primero no era quien más gastó</p>
+    <p class="d246-pista">Pasa el cursor por una figura para ver quién ganó ese duelo.</p>
+    <div class="d246-rejilla" id="d246" role="list"
+         aria-label="Una figura por cada una de las 246 listas donde el primero no era quien más gastó"></div>
+    <ul class="d246-leyenda">
+      <li><span class="d246-m azul"></span><b><span data-cifra="duelos_gana_primero"
+        data-formato="entero">161</span></b> las ganó el que iba primero</li>
+      <li><span class="d246-m verde"></span><b><span data-cifra="duelos_gana_plata"
+        data-formato="entero">85</span></b> las ganó el que más gastó</li>
+    </ul>
+    <figcaption>
+      <p><strong>Cómo se lee:</strong> una figura por lista, y el color dice quién ganó el duelo dentro
+         de ella.</p>
+      <p class="fuente">Servel: resultados y cuentas de campaña, consejeros regionales 2024.</p>
+    </figcaption>
+  </figure>
+
+  <p>Si el lugar en la papeleta no sirviera para nada, el que más gastó debería ganar casi siempre estos
+     enfrentamientos. <span class="destacado">Pierde dos de cada tres.</span></p>
+
+  <aside class="limite">
+    <p class="limite-rotulo">Hasta acá llegan los datos</p>
+    <p><strong>Lo que no podemos decir:</strong> que la plata no influya. Influye, y en
+       <span data-cifra="duelos_mismo" data-formato="entero">189</span> de las
+       <span data-cifra="muestra_listas" data-formato="entero">435</span> listas le tocó a la misma persona
+       que iba primera. Lo que muestran estos duelos es que cuando las dos cosas están separadas, pesa más
+       el lugar.</p>
+  </aside>
+</article></section>
+
+<!-- ======================================== 6 · EL CARGO PREVIO -->
+<section class="banda"><article class="capitulo" id="cap-6">
+  <span class="capitulo-num" aria-hidden="true">6</span>
+  <p class="numero">Capítulo 6</p>
+  <h2>¿Y si arriba van los que ya eran consejeros?</h2>
+
+  <p>Con la plata descartada creíamos que estábamos listas, y justo ahí se nos ocurrió otra forma de que el
+     hallazgo se cayera.</p>
+
+  <p>Un consejero que lleva cuatro años en el cargo ya le suena al votante. Entonces, si los
+     partidos ponen arriba justamente a ellos, <span class="destacado">lo que estaríamos viendo no es la
+     fuerza del primer lugar, sino la de un nombre que la gente ya conocía.</span> El lugar se estaría
+     llevando un crédito prestado.</p>
+
+  <p>Para saber si es eso, primero hay que saber quién estaba en el cargo. El Servel publica la elección
+     anterior, la de 2021, así que reconstruimos quiénes habían salido electos esa vez y buscamos esos
+     <span data-cifra="electos_2021" data-formato="entero">302</span> nombres en las listas de 2024.</p>
+
+  <p>Y sí, los partidos lo hacen. En las <span data-cifra="inc_primeros_total"
+     data-formato="entero">435</span> listas que estamos midiendo se repostularon
+     <span data-cifra="inc_personas" data-formato="entero">85</span> consejeros en ejercicio.</p>
+
+  <div class="comparar">
+    <p class="cmp-titulo">Qué porcentaje de cada grupo quedó primero en su lista:</p>
+    <div class="cmp-fila">
+      <p class="cmp-quien">Los <span data-cifra="inc_personas" data-formato="entero">85</span> consejeros
+        que volvieron a postular</p>
+      <p class="cmp-pista"><span class="cmp-barra" style="--w:68.2%"></span></p>
+      <p class="cmp-dato"><b><span data-cifra="inc_arriba_pct" data-formato="pct0">68</span>%</b></p>
+    </div>
+    <div class="cmp-fila">
+      <p class="cmp-quien">Los otros <span data-cifra="noinc_personas" data-formato="entero">2.006</span>
+        candidatos</p>
+      <p class="cmp-pista"><span class="cmp-barra gris" style="--w:18.8%"></span></p>
+      <p class="cmp-dato"><b><span data-cifra="noinc_arriba_pct" data-formato="pct0">19</span>%</b></p>
+    </div>
+    <p class="fuente">85 consejeros en ejercicio y 2.006 candidatos. Servel: resultados de 2024 y 2021.</p>
+  </div>
+
+  <p>Así que la sospecha tenía fundamento: estar en el cargo te pone en la punta de la lista
+     <span class="destacado">casi cuatro veces más seguido que al resto.</span></p>
+
+  <p>Entonces la prueba es simple. Si el primer nombre ganara solo porque ahí ponen a los que ya son
+     conocidos, en las listas que <em>no</em> encabeza un consejero la ventaja tendría que desaparecer.</p>
+
+  <p>Esas listas son <strong><span data-cifra="sin_inc_listas" data-formato="entero">377</span></strong>
+     de las <span data-cifra="inc_primeros_total" data-formato="entero">435</span>. Y la ventaja no
+     desaparece.</p>
+
+  <div class="resta con-globo">
+    <p class="resta-rotulo">Las 377 listas que no encabeza un consejero en ejercicio</p>
+    <p class="grafico-pista">Pasa el cursor por un cuadrado para ver de qué lista se trata.</p>
+    <div class="resta-rejilla" id="resta377" role="list"
+         aria-label="Un cuadrado por cada una de las 377 listas que no encabeza un consejero en ejercicio"></div>
+    <ul class="resta-leyenda">
+      <li><span class="resta-m gana"></span><b><span data-cifra="sin_inc_gana"
+          data-formato="entero">251</span></b> las gana el que va primero</li>
+      <li><span class="resta-m pierde"></span><b>126</b> las gana otro de la lista</li>
+    </ul>
+    <p class="resta-regla">
+      <span class="resta-regla-barra"><i style="width:66.6%"></i><s style="left:23.8%"></s></span>
+      <span class="resta-regla-pie"><b>66,6%</b> gana el primero &middot;
+        <b class="raya">23,8%</b> es lo que daría el azar</span>
+    </p>
+    <p class="fuente">377 listas. Servel: resultados de consejeros regionales 2024 y 2021.</p>
+  </div>
+
+  <p>Nada. No se movió nada. Ahí nos miramos y dijimos ya, esto es de verdad.</p>
+
+  <p>Y de paso apareció otra cosa. En las <span data-cifra="inc_encabeza_listas"
+     data-formato="entero">58</span> listas que sí encabeza un consejero en ejercicio, el primero gana
+     <span data-cifra="inc_encabeza_gana" data-formato="entero">51</span> veces: el
+     <span data-cifra="inc_encabeza_gana_pct" data-formato="pct0">88</span>%.
+     <span class="destacado">Encabezar la lista teniendo el cargo es lo más parecido a tener el puesto
+     asegurado.</span></p>
+</article></section>
+
+<section class="banda banda-papel2"><article class="capitulo" id="cap-7">
+  <span class="capitulo-num" aria-hidden="true">7</span>
+  <p class="numero">Capítulo 7</p>
+  <h2>Los que rompen la regla</h2>
+  <p>De los <span data-cifra="electos_total" data-formato="entero">302</span> consejeros electos en 2024,
+     <strong><span data-cifra="electos_no_primeros" data-formato="entero">98</span></strong> no iban
+     primeros en su lista: un tercio del total. Nos entusiasmamos, porque ahí tenían que estar las
+     historias. Peeero nos duró poco.</p>
+
+  <p class="pegado">Miramos de qué lugar venía cada uno de esos 98 y salió esto:</p>
+
+  <div class="de-98 con-globo">
+    <p class="d98-rotulo">Los 98 que ganaron sin ir primeros, uno por uno</p>
+    <p class="d98-pista">Pasa el cursor por una figura para ver de quién se trata.</p>
+    <div class="d98-rejilla" id="d98" role="list"
+         aria-label="Una figura por cada uno de los 98 electos que no iban primeros"></div>
+    <ul class="d98-leyenda">
+      <li><span class="d98-m dos"></span><b>46</b> iban segundos</li>
+      <li><span class="d98-m tres"></span><b>24</b> iban terceros</li>
+      <li><span class="d98-m atras"></span><b>28</b> iban cuartos o más atrás</li>
+    </ul>
+    <p class="fuente">98 de los 302 electos. Servel: resultados de consejeros regionales 2024.</p>
+  </div>
+
+  <p>Siete de cada diez no venían de atrás: venían del segundo o del tercer lugar, a un nombre de distancia.
+     <span class="destacado">Romper la regla casi siempre es romperla por poco.</span></p>
+
+  <p>Y los que sí venían de atrás casi siempre traían algo en la mano. De los 98,
+     <strong><span data-cifra="no1_mayor_gasto" data-formato="entero">42</span></strong> habían puesto la
+     campaña más cara de su lista.</p>
+
+  <p class="pegado">Así que fuimos sacando. Primero los que venían del segundo o el tercer lugar. Después
+     los que pusieron la campaña más cara de su lista. Después los que ya eran consejeros cuando se armaron
+     las listas. Lo que queda son los que ganaron sin nada de eso:</p>
+
+  <p class="cifra-grande con-globo"><span data-cifra="no1_raros" data-formato="entero">15</span>
+    <span class="cifra-monitos" id="monitos15" role="list"
+          aria-label="Una figura por cada una de las 15 personas"></span>
+    <span class="cifra-grande-pie">personas en todo Chile</span></p>
+  <p class="fuente fuente-cifra">302 electos. Servel: resultados de consejeros regionales 2024 y 2021, y
+     cuentas de campaña.</p>
+
+  <p>Quince, de 302. Cinco de ellos iban últimos en su lista.</p>
+
+  <p>Quisimos saber quiénes eran y esperábamos encontrarnos con quince desconocidos. No fue eso. De algunos de
+     ellos encontramos una trayectoria pública anterior a la elección, y de ahí nos quedó una sospecha que la
+     base no puede confirmar: <span class="destacado">lo que los hace conocidos no entra en ninguna
+     planilla.</span> Son gente de la que se habla en su comuna y no en el país. Acá van cuatro ejemplos.</p>
+
+  <div id="fichas" class="fichas"></div>
+
+  <p class="fuente fuente-fichas">Lugar en la lista, votos y gasto: Servel. Trayectorias: <em>La Estrella de
+     Chiloé</em> (Gallardo); <em>El Siglo</em>, <em>Crónica Digital</em> y <em>Diario El Día</em> (Chacana);
+     <em>El Sur</em>, <em>Diario Concepción</em> y las actas del consejo regional del Biobío
+     (Peñailillo); y el sitio del Partido Humanista, <em>El
+     Mostrador</em> y los resultados municipales de 2008 y 2016 (Ojeda). Las biografías oficiales salen de
+     los sitios de cada consejo regional.</p>
+
+</article></section>
+
+<!-- ======================================== 9 · REFLEXIONES -->
+<section class="banda banda-azul banda-preguntas"><article class="capitulo" id="cap-8">
+  <span class="capitulo-num" aria-hidden="true">8</span>
+  <p class="numero">Capítulo 8</p>
+  <h2>Reflexiones</h2>
+  <p class="golpe">Ya está claro: el lugar importa, y harto.</p>
+
+  <p>Lo probamos contra el azar, contra la plata y contra el cargo previo, y aguantó las tres veces.</p>
+
+  <p><span class="destacado">Nada de esto es ilegal.</span> La ley permite que cada partido ordene su lista como quiera y no le entrega ninguna
+     ventaja a quien queda arriba. La ventaja aparece después, cuando el votante tiene la papeleta en la mano.</p>
+
+  <p>La próxima elección de consejeros regionales es en 2028. El orden de los nombres lo van a decidir los
+     partidos otra vez, en reuniones internas que no quedan en ningún registro público.</p>
+
+  <div class="cierre-bloque">
+    <h3>Ahora sabes que marcar el primer nombre es parte de lo que lo deja en el cargo.</h3>
+    <p class="cierre-pregunta">¿Lo marcarías igual?</p>
+  </div>
+</article></section>
+
+<!-- ======================================== 10 · CÓMO LO HICIMOS -->
+
+<section class="banda banda-lapices"><article class="capitulo metodo" id="cap-9">
+  <span class="capitulo-num" aria-hidden="true">9</span>
+  <p class="numero">Capítulo 9</p>
+  <h2>Cómo lo hicimos</h2>
+  <p>Nada de esto es secreto: todo sale de datos públicos y cualquiera puede rehacerlo. Acá van las
+     decisiones que tomamos y de dónde sacamos cada cosa, por si nos quieres revisar.</p>
+
+  <h3>¿De dónde salen los datos?</h3>
+  <p>De dos bases del Servel: los resultados de la elección de 2024 y el reporte de gastos de campaña.
+     Las cruzamos nombre por nombre.</p>
+  <p>El cruce no sale solo. Las dos bases escriben los nombres distinto: con y sin segundo apellido, con y
+     sin tildes, a veces con el orden cambiado. Lo hicimos por nombre completo y circunscripción, y
+     revisamos a mano los que no calzaban exacto.</p>
+  <p>Quedó una sola base con <span data-cifra="candidaturas_total" data-formato="entero">2.515</span>
+     candidaturas de <span data-cifra="circunscripciones" data-formato="entero">66</span>
+     circunscripciones. De cada una sabemos tres cosas: en qué lugar de su lista iba, cuántos votos sacó y
+     cuánto declaró haber gastado.</p>
+
+  <h3>¿Por qué no entran todas las listas?</h3>
+
+  <div class="reparto" role="img"
+       aria-label="De las 702 listas de la elección, 110 llevaban un nombre, 157 llevaban dos y 435 llevaban tres o más">
+    <p class="reparto-rotulo">Las <span data-cifra="listas_total" data-formato="entero">702</span> listas
+       de la elección</p>
+    <div class="reparto-barra">
+      <span class="reparto-trozo uno"  data-trozo="listas_un_nombre"   style="width:15.7%"></span>
+      <span class="reparto-trozo dos"  data-trozo="listas_dos_nombres" style="width:22.4%"></span>
+      <span class="reparto-trozo tres" data-trozo="muestra_listas"     style="width:61.9%"></span>
+    </div>
+    <ul class="reparto-pie">
+      <li><i class="uno"></i><span class="reparto-txt"><b><span data-cifra="listas_un_nombre"
+          data-formato="entero">110</span></b> de un nombre<em>fuera de todo cálculo</em></span></li>
+      <li><i class="dos"></i><span class="reparto-txt"><b><span data-cifra="listas_dos_nombres"
+          data-formato="entero">157</span></b> de dos nombres<em>solo para ver quién ganó</em></span></li>
+      <li><i class="tres"></i><span class="reparto-txt"><b><span data-cifra="muestra_listas"
+          data-formato="entero">435</span></b> de tres o más<em>todo lo demás</em></span></li>
+    </ul>
+  </div>
+  <p><b>Las de un nombre quedan fuera de todo.</b> Si hay un solo candidato, va primero por obligación y no
+     hay con quién compararlo.</p>
+  <p><b>Las de dos nombres sirven para una sola pregunta:</b> si el primero fue o no el más votado, y esa
+     cuenta ya la hicimos en el capítulo 4. No las usamos para medir cuántos votos se lleva cada lugar,
+     porque con dos nombres no se puede separar el efecto del orden del simple hecho de ser uno de dos.</p>
+  <p><b>Las de tres nombres o más son el grueso del trabajo:</b> 435 listas y 2.091 candidaturas. Ahí sí se
+     puede comparar.</p>
+
+  <h3>¿Qué quiere decir que el primero gane su lista?</h3>
+  <p>Hablamos de votos, no de cargos. Una lista la gana el que va primero cuando el candidato del lugar 1
+     fue el más votado de esa lista, le haya tocado asiento o no. Lo medimos así porque el asiento depende
+     además de cuántos cupos ganó la lista completa, y eso no tiene que ver con el orden de los nombres.</p>
+  <p>Y ojo con una coincidencia que confunde. El primero gana
+     <span data-cifra="listas_donde_gano_el_primero" data-formato="entero">302</span> de las
+     <span data-cifra="muestra_listas" data-formato="entero">435</span> listas, y en esta elección se
+     eligieron <span data-cifra="electos_total" data-formato="entero">302</span> consejeros. Son dos cosas
+     distintas que por casualidad dan el mismo número.</p>
+
+  <h3>¿Y los que declararon cero gastos?</h3>
+  <p><span data-cifra="no_declara_gasto" data-formato="entero">185</span> candidaturas aparecen con cero,
+     pero ese cero no significa lo mismo en todas. De esas, 55 tienen la cuenta aprobada por el Servel: ahí el
+     cero quiere decir que no gastaron. Otras 110 la tienen rechazada y 20 aprobada con observaciones: ahí el
+     cero quiere decir que no rindieron, que es distinto.</p>
+  <p>Por eso, cuando mostramos a alguien como ejemplo usamos solo cuentas aprobadas en cero. En los cálculos
+     generales dejamos el cero tal como viene: si sacáramos a los que no rindieron, nos quedaríamos solo
+     con los que cumplieron con el Servel, y esos no son un grupo cualquiera de candidatos.</p>
+
+  <h3>Fuentes</h3>
+  <div class="libro" id="libro">
+  <ul class="fuentes">
+    <li><a href="https://www.servel.cl/" rel="noopener">Servicio Electoral de Chile (Servel)</a>: resultados
+      de la elección de consejeros regionales 2024 y reporte de ingresos y gastos electorales.</li>
+    <li><a href="https://www.bcn.cl/leychile/navegar?idNorma=243771" rel="noopener">Ley 19.175</a>, artículos
+      96 y 97: cifra repartidora y reparto de cupos dentro de la lista. El artículo 96 proclama electos
+      a “los que hubieren obtenido las más altas mayorías individuales”.</li>
+    <li><a href="https://www.bcn.cl/leychile/navegar?idNorma=30082" rel="noopener">Ley 18.700</a>, artículos
+      23 a 25: sorteo del orden de las listas en la cédula.</li>
+    <li><a href="https://www.servel.cl/metodo-dhondt/" rel="noopener">Servel, método D'Hondt</a>.</li>
+    <li>Servel: resultados de la elección de consejeros regionales 2021, mesa por mesa, usados para
+      reconstruir quiénes estaban en el cargo.</li>
+    <li>Prensa regional consultada para los casos del capítulo 7, entre ella
+      <em>La Estrella de Chiloé</em> (ediciones del 30 de octubre y del 20 de noviembre de 2024), y los
+      registros públicos de los consejos regionales de Arica y Parinacota, Biobío, Coquimbo y Los Lagos:
+      actas de sesión, boletines y certificados de acuerdo.</li>
+    <li>Para las fichas del capítulo 7: <em>Diario El Día</em> (La Serena), <em>El Siglo</em> y
+      <em>Crónica Digital</em> para la trayectoria de Valeria Chacana; para la de Carlos Ojeda, su perfil en
+      el <a href="https://partidohumanista.cl/referentes/cargos-electos-humanistas/" rel="noopener">sitio
+      del Partido Humanista</a>, <em>El Mostrador</em> y los resultados municipales de 2008 y 2016; para la de
+      Jaime Peñailillo, <em>El Sur</em> (18 de agosto de 2024) y <em>Diario Concepción</em> (21 de noviembre
+      de 2019); sitios oficiales de los consejos
+      regionales de Coquimbo y del Biobío; e InfoProbidad para las declaraciones de patrimonio e
+      intereses.</li>
+    <li>Mauricio Morales Quiroga y Ariel Becerra, “El efecto de la posición del candidato en la papeleta de
+      votación. El caso de las elecciones locales chilenas de 2008 y 2012”,
+      <a href="https://revistas.uniandes.edu.co/index.php/colombia-int/article/view/2878" rel="noopener">Colombia
+      Internacional</a>, 2018.</li>
+    <li>Mauricio Morales y Patricio Navia, “Does the Place on the List Affect the Chances of Winning in an
+      Open-list System? The Case of Chile in the Regional Elections of 2013”, documento de trabajo,
+      Universidad Diego Portales, 2015. Citado en el artículo anterior; no está publicado en una revista.</li>
+    <li>Daniel Ho y Kosuke Imai, “Estimating Causal Effects of Ballot Order from a Randomized Natural
+      Experiment”,
+      <a href="https://academic.oup.com/poq/article-lookup/doi/10.1093/poq/nfn018" rel="noopener">Public
+      Opinion Quarterly</a>, 2008.</li>
+    <li>Darren Grant, “The ballot order effect is huge: evidence from Texas”,
+      <a href="http://link.springer.com/10.1007/s11127-017-0454-8" rel="noopener">Public Choice</a>, 2017.</li>
+    <li>DecideChile (Unholster),
+      <a href="https://www.unholster.com/prensa/2021/6/9/el-efecto-del-orden-en-la-papeleta-de-constituyentes-68-de-los-elegidos-iban-en-la-posicin-1-o-2-de-su-lista" rel="noopener">análisis
+      del orden en la papeleta de constituyentes</a>, 2021.</li>
+  </ul>
+  </div>
+</article></section>
+
+
+</main>
+
+<footer class="pie">
+  <p><strong>Primero en la lista, primero en el cargo</strong> · Fernanda Diez y Amanda González</p>
+  <p>COM-208 Narración Gráfica de No Ficción · Facultad de Comunicaciones, Pontificia Universidad
+     Católica de Chile · Segundo semestre de 2026</p>
+  <p>Datos: Servel y Biblioteca del Congreso Nacional.</p>
+  <p>Todo el código, los datos y la documentación del proceso están en
+     <a href="https://github.com/amanda-gonzalezz/Repo_Proyecto_Diez_Gonzalez"
+        rel="noopener">el repositorio del proyecto</a>.</p>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>
