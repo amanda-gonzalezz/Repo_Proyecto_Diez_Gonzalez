@@ -8,7 +8,6 @@ Segundo semestre de 2026
 
 - **Sitio publicado:** https://amanda-gonzalezz.github.io/Repo_Proyecto_Diez_Gonzalez/
 - **Repositorio:** https://github.com/amanda-gonzalezz/Repo_Proyecto_Diez_Gonzalez
-- **Código del sitio:** `docs/`
 
 ---
 
@@ -63,7 +62,7 @@ Bajó cuatro puntos, de 69,4 % a 65,4 %.
 
 ### Cómo evolucionó
 
-**Primer cambio: de comparar candidatos a comparar compañeros de lista.** La propuesta original
+**Pasamos de comparar candidatos a comparar compañeros de lista.** La propuesta original
 era un gráfico de dispersión de posición contra porcentaje de votos para todo el país, con los
 puntos coloreados por tramo de gasto. Al construirlo nos dimos cuenta de que ese gráfico mezcla
 cosas que no se pueden mezclar: un candidato en Santiago y uno en Aysén no compiten por lo mismo,
@@ -71,7 +70,7 @@ no enfrentan al mismo electorado y no están en papeletas comparables. La compar
 aísla el orden es dentro de la lista, y eso cambió toda la medición y, con ella, la estructura
 del reportaje.
 
-**Segundo cambio: apareció una explicación alternativa que no estaba en la hipótesis.** El gasto
+**Apareció una explicación alternativa que no estaba en la hipótesis.** El gasto
 era el control que teníamos previsto. Trabajando los datos nos encontramos con otro: los partidos
 suelen poner arriba a quien ya tiene el cargo. Si los consejeros en ejercicio van primeros y ganan
 porque ya son conocidos, el orden no estaría explicando nada. Lo medimos: 85 consejeros en
@@ -79,7 +78,7 @@ ejercicio se repostularon, encabezan 58 de las 435 listas y ganan 51 de esas 58.
 real, pero chico en volumen. Al sacar esas 58 listas quedan 377 y el primero sigue ganando el
 66,6 %. Ese control no estaba en la hipótesis inicial y terminó siendo el capítulo 6.
 
-**Tercer cambio: la pregunta por el tamaño de la lista se volvió un criterio de muestra.** Una de
+**La pregunta por el tamaño de la lista se volvió un criterio de muestra.** Una de
 las preguntas de la Entrega 01 era si el efecto es más fuerte en listas largas. Al trabajarla
 entendimos que en una lista de dos nombres el primero gana la mitad de las veces por puro azar,
 así que el porcentaje no significa lo mismo según el tamaño. En vez de un gráfico, el tamaño de
