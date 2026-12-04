@@ -3,8 +3,6 @@
 **Primero en la lista, primero en el cargo**
 
 Fernanda Diez y Amanda González
-COM-208 Narración Gráfica de No Ficción · Facultad de Comunicaciones, Pontificia Universidad Católica de Chile
-Segundo semestre de 2026
 
 - **Sitio publicado:** https://amanda-gonzalezz.github.io/Repo_Proyecto_Diez_Gonzalez/
 - **Repositorio:** https://github.com/amanda-gonzalezz/Repo_Proyecto_Diez_Gonzalez
@@ -97,7 +95,7 @@ azar se calcula lista por lista como 1 dividido por su tamaño.
   ordenado de norte a sur, que permite comparar valores con precisión, cosa que un mapa de calor
   no hace bien. El territorio igual quedó en la pieza, como esquema de las 66 circunscripciones.
 
-### Preguntas de la Entrega 01, una por una
+### Preguntas de la Entrega 01
 
 | Pregunta | Respuesta | Dónde está en el sitio |
 |:--|:--|:--|
@@ -147,21 +145,3 @@ permite. El detalle completo, encargo por encargo, está en
   narrativa, la identidad visual y qué se muestra y qué no.
 - **Con apoyo de IA:** escritura y depuración de HTML, CSS y JavaScript, y la verificación
   técnica del sitio en distintos tamaños de pantalla.
-
----
-
-## 4. Contenido de esta carpeta
-
-```
-Entrega_06/
-├── README.md                          este archivo
-├── proceso_desarrollo_y_uso_ia.md     el proceso completo y el registro de uso de IA
-├── visualizaciones/
-│   ├── analisis_visualizaciones.md    qué comunica cada pieza y por qué está donde está
-│   ├── codigo/                        el cuaderno de Altair y los tres scripts de Python
-│   ├── base_datos/                    los CSV y la ficha técnica
-│   └── imagenes/                      imagen de referencia de cada visualización
-└── diseno-historia/
-    ├── analisis_diseno.md             estructura narrativa, recorrido, textos y decisiones visuales
-    └── recursos/
-```
