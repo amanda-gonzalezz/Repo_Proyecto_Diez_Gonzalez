@@ -214,9 +214,6 @@ Quedan registradas porque son parte del diseño.
 
 ---
 
-## 5. Responsive
+## 5. Adaptación a celular
 
-El sitio está pensado para leerse en teléfono, que es donde se lee la mayoría del periodismo. El
-ancho de texto es de 740 px como máximo y todo lo demás se adapta por debajo de 680 px: el cuerpo
-baja a 17,5 px, la papeleta pasa a una columna, el mapa de las 66 pone el nombre de la región
-arriba de sus casillas en vez de al lado, y las rejillas achican sus figuras.
+Decidimos adaptar el reportaje tanto a computadores como a teléfonos celulares, considerando que muchos lectores acceden a contenidos periodísticos desde estos dispositivos. Para facilitar la lectura y el recorrido por la historia, ajustamos el tamaño de los textos y la distribución de las visualizaciones según el tamaño de la pantalla. Por ejemplo, la papeleta pasa a mostrarse en una sola columna y los nombres de las regiones se ubican sobre sus respectivas casillas. De esta manera, buscamos que el lector pueda comprender la información sin dificultades, independientemente del dispositivo que utilice.
