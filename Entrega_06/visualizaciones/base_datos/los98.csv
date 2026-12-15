@@ -1,0 +1,99 @@
+circunscripcion,grupo,nombre,posicion_lista,tamano_lista
+Aisén,dos,Ximena Novoa Perez,2,4
+Antofagasta,dos,Alejandro Rodrigo Cifuentes Mancilla,2,6
+Arica,dos,Maria Jose Victoriano Cautivo,2,11
+Arica,dos,Romina Cecilia Cifuentes Gonzalez,2,10
+Arica,dos,Sofia Clavijo Medalla,2,11
+Cachapoal II,dos,Alex Ramirez Ortiz,2,8
+Cachapoal II,dos,Manuel Antonio Morales Burgos,2,5
+Capitán Prat,dos,Rodrigo Rivera Tejeda,2,2
+Cardenal Caro,dos,Jose Ignacio Gonzalez Pino,2,2
+Cautín I,dos,Hans Van Der Molen Mora,2,7
+Cautín II,dos,Gilda Mendoza Vasquez,2,8
+Cautín II,dos,Jose Lizama Diaz,2,5
+Cautín II,dos,Mauricio Eduardo Devaud Morales,2,6
+Chañaral,dos,Freddy Rubina Aracena,2,2
+Chañaral,dos,Manuel Hugo Reyes Cuello,2,2
+Chiloé,dos,Javier Cabello Stom,2,4
+Choapa,dos,Angel Gonzalez Aguilera,2,3
+Choapa,dos,Denis Enrique Cortes Vargas,2,4
+Concepción II,dos,Pedro Venegas Castro,2,6
+Copiapó,dos,Francisco Cortez Pallauta,2,7
+Coyhaique,dos,Benjamin Infante Rodriguez-peña,2,6
+Coyhaique,dos,Pablo Guglielmi Asenjo,2,6
+Diguillín,dos,Christopher Casanova Gonzalez,2,8
+Diguillín,dos,Mario Alexis Urra Zambrano,2,3
+Huasco,dos,Igor Verdugo Herrera,2,3
+Huasco,dos,Jorge Nelson Torres Torres,2,3
+Iquique,dos,Jorge Mariano Muñoz Gonzalez,2,11
+Itata,dos,Wilson Marcelo Ponce Hernandez,2,2
+Linares,dos,Francisco Duran Ramirez,2,5
+Llanquihue,dos,Cesar Negron Barria,2,6
+Llanquihue,dos,Patricia del Carmen Gallardo Breuel,2,4
+Magallanes,dos,Robert Kurt Weissohn Heck,2,7
+Malleco,dos,Hugo Rolando Monsalves Castillo,2,5
+Marga Marga,dos,Cristian Humberto Fuentes Duque,2,3
+Osorno,dos,Eduardo Andres Parada Silva,2,4
+Parinacota,dos,Daniel Alexis Linares Zegarra,2,3
+Petorca,dos,Juan Ibacache Ibacache,2,2
+Punilla,dos,Arnoldo Manuel Jimenez Venegas,2,3
+Punilla,dos,Pablo Jimenez Acuña,2,4
+Punilla,dos,Sergio Ruiz Aedo,2,3
+Ranco,dos,Sarita Evelyne Jaramillo Arismendi,2,5
+Santiago III,dos,Leslie Susana Venegas Venegas,2,3
+Santiago V,dos,Marcelo Zunino Poblete,2,3
+Talca,dos,Gonzalo Montero Viveros,2,7
+Tocopilla,dos,Humberto Pablo Fuentes Lagos,2,2
+Valdivia,dos,Ariel Muñoz Morales,2,9
+Biobío,tres,Roberts Cordova Bustos,3,5
+Cachapoal I,tres,Claudio Alberto Schmincke Martinez,3,5
+Cachapoal II,tres,Deysi Navarro Padilla,3,4
+Cachapoal II,tres,Lucia Muñoz Sandoval,3,8
+Cautín II,tres,Julio Nelson Marileo Calfuqueo,3,4
+Concepción I,tres,Enzo Cristobal Parra Moscoso,3,5
+Concepción II,tres,Yasna Lorena Jaramillo Riquelme,3,5
+Cordillera,tres,Valeria Isidora Ortega Contreras,3,3
+Curicó,tres,Roman Pavez Lopez,3,6
+Diguillín,tres,Marcelo Cifuentes Cifuentes,3,8
+Iquique,tres,Luis Domingo Milla Ramirez,3,8
+Iquique,tres,Nestor Jofre Nuñez,3,10
+Llanquihue,tres,Rodrigo Arismendi Valenzuela,3,8
+Magallanes,tres,Nano Soto Muñoz,3,7
+Osorno,tres,Carlos Schwalm Urzua,3,5
+Quillota,tres,Giselle Makarena Ahumada Espina,3,3
+Ranco,tres,Sebastian Andres Gomez Perez,3,5
+San Felipe,tres,Rodolfo Silva Gonzalez,3,3
+Talca,tres,Sergio Patricio Aguilo Melo,3,5
+Tamarugal,tres,Lucero Isabel Callpa Flores,3,3
+Valdivia,tres,Felipe Armando Lopez Palma,3,9
+Valdivia,tres,Juan Carlos Farias Silva,3,5
+Valparaíso I,tres,Catalina Maria Thauby Krebs,3,5
+Valparaíso II,tres,Paulina Yañez Gula,3,3
+Arauco,atras,Cristian Medina Cea,4,4
+Arica,atras,Carlos Jorge Ojeda Murillo,7,11
+Arica,atras,Cristian Godofredo Villanueva Rosales,8,9
+Arica,atras,Denisse Andrea Morales Flores,4,9
+Arica,atras,Lin-kiu Odila Ly Fumey,7,10
+Biobío,atras,Juan Carlos Medina Martinez,4,6
+Cachapoal II,atras,Jacqueline Andrea Jorquera Reinoso,5,8
+Chiloé,atras,Freddy Gallardo Pacheco,4,4
+Choapa,atras,Juan Jalet Hisi Espinoza,4,4
+Colchagua,atras,Gerardo Contreras Jorquera,4,4
+Concepción I,atras,Jaime Peñailillo Garrido,6,6
+Concepción III,atras,Francisco Javier Reyes Aguayo,4,6
+Copiapó,atras,Emilio Cristian Bianchi Cañas,8,8
+Copiapó,atras,Felipe Alberto Fuentes Zumaran,5,7
+Copiapó,atras,Fernando Ghiglino Pizarro,4,8
+Diguillín,atras,Carlos Chandia Bravo,5,5
+Elqui,atras,Belen Auger Julien,4,6
+Elqui,atras,Valeria Patricia Chacana Alarcon,5,8
+Iquique,atras,Anally Patricia Ferreira Herrera,4,10
+Iquique,atras,Francisco Lincheo Torrejon,4,9
+Iquique,atras,Lautaro Enrique Lobos Lara,6,11
+Linares,atras,Ismael Fuentes Castro,4,4
+Linares,atras,Pablo Eduardo Gutierrez Pareja,5,5
+Llanquihue,atras,Luis Becerra Vargas,4,7
+Llanquihue,atras,Yasna Nicole Vasquez Vidal,4,5
+Marga Marga,atras,Emmanuel Olfos Vargas,4,4
+Santiago V,atras,Sergio Andres Morales Mendez,4,4
+Valdivia,atras,Mario Schmeisser Muñoz,4,9
