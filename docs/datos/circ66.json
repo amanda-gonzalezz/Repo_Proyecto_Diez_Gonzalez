@@ -1,0 +1,346 @@
+[
+{
+"r": "Arica y Parinacota",
+"c": [
+{
+"n": "Arica",
+"e": 11
+},
+{
+"n": "Parinacota",
+"e": 3
+}
+]
+},
+{
+"r": "Tarapacá",
+"c": [
+{
+"n": "Iquique",
+"e": 11
+},
+{
+"n": "Tamarugal",
+"e": 3
+}
+]
+},
+{
+"r": "Antofagasta",
+"c": [
+{
+"n": "Antofagasta",
+"e": 8
+},
+{
+"n": "El Loa",
+"e": 5
+},
+{
+"n": "Tocopilla",
+"e": 3
+}
+]
+},
+{
+"r": "Atacama",
+"c": [
+{
+"n": "Chañaral",
+"e": 2
+},
+{
+"n": "Copiapó",
+"e": 8
+},
+{
+"n": "Huasco",
+"e": 4
+}
+]
+},
+{
+"r": "Coquimbo",
+"c": [
+{
+"n": "Choapa",
+"e": 4
+},
+{
+"n": "Elqui",
+"e": 8
+},
+{
+"n": "Limarí",
+"e": 4
+}
+]
+},
+{
+"r": "Valparaíso",
+"c": [
+{
+"n": "Isla de Pascua",
+"e": 2
+},
+{
+"n": "Los Andes",
+"e": 2
+},
+{
+"n": "Marga Marga",
+"e": 4
+},
+{
+"n": "Petorca",
+"e": 2
+},
+{
+"n": "Quillota",
+"e": 3
+},
+{
+"n": "San Antonio",
+"e": 3
+},
+{
+"n": "San Felipe",
+"e": 3
+},
+{
+"n": "Valparaíso I",
+"e": 5
+},
+{
+"n": "Valparaíso II",
+"e": 4
+}
+]
+},
+{
+"r": "Metropolitana",
+"c": [
+{
+"n": "Chacabuco",
+"e": 2
+},
+{
+"n": "Cordillera",
+"e": 3
+},
+{
+"n": "Maipo",
+"e": 3
+},
+{
+"n": "Melipilla",
+"e": 2
+},
+{
+"n": "Santiago I",
+"e": 3
+},
+{
+"n": "Santiago II",
+"e": 4
+},
+{
+"n": "Santiago III",
+"e": 3
+},
+{
+"n": "Santiago IV",
+"e": 4
+},
+{
+"n": "Santiago V",
+"e": 4
+},
+{
+"n": "Santiago VI",
+"e": 4
+},
+{
+"n": "Talagante",
+"e": 2
+}
+]
+},
+{
+"r": "O'Higgins",
+"c": [
+{
+"n": "Cachapoal I",
+"e": 5
+},
+{
+"n": "Cachapoal II",
+"e": 8
+},
+{
+"n": "Cardenal Caro",
+"e": 2
+},
+{
+"n": "Colchagua",
+"e": 5
+}
+]
+},
+{
+"r": "Maule",
+"c": [
+{
+"n": "Cauquenes",
+"e": 2
+},
+{
+"n": "Curicó",
+"e": 6
+},
+{
+"n": "Linares",
+"e": 5
+},
+{
+"n": "Talca",
+"e": 7
+}
+]
+},
+{
+"r": "Ñuble",
+"c": [
+{
+"n": "Diguillín",
+"e": 8
+},
+{
+"n": "Itata",
+"e": 4
+},
+{
+"n": "Punilla",
+"e": 4
+}
+]
+},
+{
+"r": "Biobío",
+"c": [
+{
+"n": "Arauco",
+"e": 4
+},
+{
+"n": "Biobío",
+"e": 6
+},
+{
+"n": "Concepción I",
+"e": 6
+},
+{
+"n": "Concepción II",
+"e": 6
+},
+{
+"n": "Concepción III",
+"e": 6
+}
+]
+},
+{
+"r": "La Araucanía",
+"c": [
+{
+"n": "Cautín I",
+"e": 7
+},
+{
+"n": "Cautín II",
+"e": 8
+},
+{
+"n": "Malleco",
+"e": 5
+}
+]
+},
+{
+"r": "Los Ríos",
+"c": [
+{
+"n": "Ranco",
+"e": 5
+},
+{
+"n": "Valdivia",
+"e": 9
+}
+]
+},
+{
+"r": "Los Lagos",
+"c": [
+{
+"n": "Chiloé",
+"e": 4
+},
+{
+"n": "Llanquihue",
+"e": 8
+},
+{
+"n": "Osorno",
+"e": 6
+},
+{
+"n": "Palena",
+"e": 2
+}
+]
+},
+{
+"r": "Aysén",
+"c": [
+{
+"n": "Aisén",
+"e": 4
+},
+{
+"n": "Capitán Prat",
+"e": 2
+},
+{
+"n": "Coyhaique",
+"e": 6
+},
+{
+"n": "General Carrera",
+"e": 2
+}
+]
+},
+{
+"r": "Magallanes",
+"c": [
+{
+"n": "Antártica Chilena",
+"e": 2
+},
+{
+"n": "Magallanes",
+"e": 7
+},
+{
+"n": "Tierra del Fuego",
+"e": 2
+},
+{
+"n": "Última Esperanza",
+"e": 3
+}
+]
+}
+]

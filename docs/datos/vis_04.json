@@ -1,0 +1,286 @@
+{
+ "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+ "background": "#FBF9F3",
+ "data": {
+  "url": "datos/vis_04_regiones.csv"
+ },
+ "width": "container",
+ "height": 620,
+ "layer": [
+  {
+   "mark": {
+    "type": "bar",
+    "size": 24,
+    "cornerRadiusEnd": 2,
+    "color": "#2340D8"
+   },
+   "encoding": {
+    "x": {
+     "field": "pct",
+     "type": "quantitative",
+     "title": "% de listas donde el más votado era el que iba primero",
+     "scale": {
+      "domain": [
+       0,
+       100
+      ]
+     },
+     "axis": {
+      "values": [
+       0,
+       50,
+       100
+      ]
+     }
+    },
+    "y": {
+     "field": "region_corta",
+     "type": "nominal",
+     "title": null,
+     "sort": [
+      "Arica y Parinacota",
+      "Tarapacá",
+      "Antofagasta",
+      "Atacama",
+      "Coquimbo",
+      "Valparaíso",
+      "Metropolitana",
+      "O'Higgins",
+      "Maule",
+      "Ñuble",
+      "Biobío",
+      "La Araucanía",
+      "Los Ríos",
+      "Los Lagos",
+      "Aysén",
+      "Magallanes"
+     ],
+     "axis": {
+      "labelFontSize": 11,
+      "labelFontWeight": 600,
+      "labelPadding": 8,
+      "domain": false,
+      "ticks": false
+     }
+    },
+    "tooltip": [
+     {
+      "field": "region_corta",
+      "type": "nominal",
+      "title": "Región"
+     },
+     {
+      "field": "pct",
+      "type": "quantitative",
+      "title": "Gana el primero",
+      "format": ".1f"
+     },
+     {
+      "field": "azar",
+      "type": "quantitative",
+      "title": "Daría el azar",
+      "format": ".1f"
+     }
+    ]
+   }
+  },
+  {
+   "mark": {
+    "type": "tick",
+    "thickness": 3,
+    "size": 28,
+    "color": "#14110F"
+   },
+   "encoding": {
+    "x": {
+     "field": "azar",
+     "type": "quantitative",
+     "title": "% de listas donde el más votado era el que iba primero",
+     "scale": {
+      "domain": [
+       0,
+       100
+      ]
+     }
+    },
+    "y": {
+     "field": "region_corta",
+     "type": "nominal",
+     "title": null,
+     "sort": [
+      "Arica y Parinacota",
+      "Tarapacá",
+      "Antofagasta",
+      "Atacama",
+      "Coquimbo",
+      "Valparaíso",
+      "Metropolitana",
+      "O'Higgins",
+      "Maule",
+      "Ñuble",
+      "Biobío",
+      "La Araucanía",
+      "Los Ríos",
+      "Los Lagos",
+      "Aysén",
+      "Magallanes"
+     ],
+     "axis": {
+      "labelFontSize": 11,
+      "labelFontWeight": 600,
+      "labelPadding": 8,
+      "domain": false,
+      "ticks": false
+     }
+    },
+    "tooltip": [
+     {
+      "field": "region_corta",
+      "type": "nominal",
+      "title": "Región"
+     },
+     {
+      "field": "pct",
+      "type": "quantitative",
+      "title": "Gana el primero",
+      "format": ".1f"
+     },
+     {
+      "field": "azar",
+      "type": "quantitative",
+      "title": "Daría el azar",
+      "format": ".1f"
+     }
+    ]
+   }
+  },
+  {
+   "mark": {
+    "type": "text",
+    "dx": 7,
+    "align": "left",
+    "font": "Inter, system-ui, sans-serif",
+    "fontSize": 11,
+    "color": "#14110F",
+    "fontWeight": 700
+   },
+   "encoding": {
+    "x": {
+     "field": "pct",
+     "type": "quantitative",
+     "title": "% de listas donde el más votado era el que iba primero",
+     "scale": {
+      "domain": [
+       0,
+       100
+      ]
+     },
+     "axis": {
+      "values": [
+       0,
+       50,
+       100
+      ]
+     }
+    },
+    "y": {
+     "field": "region_corta",
+     "type": "nominal",
+     "title": null,
+     "sort": [
+      "Arica y Parinacota",
+      "Tarapacá",
+      "Antofagasta",
+      "Atacama",
+      "Coquimbo",
+      "Valparaíso",
+      "Metropolitana",
+      "O'Higgins",
+      "Maule",
+      "Ñuble",
+      "Biobío",
+      "La Araucanía",
+      "Los Ríos",
+      "Los Lagos",
+      "Aysén",
+      "Magallanes"
+     ],
+     "axis": {
+      "labelFontSize": 11,
+      "labelFontWeight": 600,
+      "labelPadding": 8,
+      "domain": false,
+      "ticks": false
+     }
+    },
+    "text": {
+     "field": "pct",
+     "type": "quantitative",
+     "format": ".0f"
+    },
+    "tooltip": [
+     {
+      "field": "region_corta",
+      "type": "nominal",
+      "title": "Región"
+     },
+     {
+      "field": "pct",
+      "type": "quantitative",
+      "title": "Gana el primero",
+      "format": ".1f"
+     },
+     {
+      "field": "azar",
+      "type": "quantitative",
+      "title": "Daría el azar",
+      "format": ".1f"
+     }
+    ]
+   }
+  }
+ ],
+ "config": {
+  "view": {
+   "strokeWidth": 0
+  },
+  "axis": {
+   "labelFont": "Inter, system-ui, sans-serif",
+   "titleFont": "Inter, system-ui, sans-serif",
+   "labelColor": "#14110F",
+   "titleColor": "#14110F",
+   "labelFontSize": 11,
+   "titleFontSize": 10.5,
+   "titleFontWeight": 600,
+   "domainColor": "#14110F",
+   "tickColor": "#14110F",
+   "grid": false,
+   "labelPadding": 6,
+   "titlePadding": 14
+  },
+  "legend": {
+   "labelFont": "Inter, system-ui, sans-serif",
+   "titleFont": "Inter, system-ui, sans-serif",
+   "labelColor": "#14110F",
+   "titleColor": "#14110F",
+   "labelFontSize": 11,
+   "titleFontSize": 10.5,
+   "symbolType": "circle",
+   "orient": "top",
+   "direction": "horizontal",
+   "title": null,
+   "offset": 8
+  },
+  "background": "#F2EFE6"
+ },
+ "padding": {
+  "left": 4,
+  "top": 4,
+  "right": 10,
+  "bottom": 8
+ },
+ "autosize": {
+  "type": "fit",
+  "contains": "padding"
+ }
+}

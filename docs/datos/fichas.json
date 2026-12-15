@@ -1,0 +1,64 @@
+[
+  {
+    "fichas": [
+      {
+        "nombre": "Freddy Gallardo Pacheco",
+        "partido": "Independientes",
+        "circunscripcion": "Chiloé",
+        "lista": "V",
+        "posicion": 4,
+        "tamano": 4,
+        "votos": 8912,
+        "pct": 52.7,
+        "gasto": 0,
+        "cuenta": "Rechaza",
+        "electo": true,
+        "texto": "En Quellón lo conocen hace décadas. Fue concejal en cuatro períodos entre 1996 y 2016, y antes de eso ya se subía a los escenarios: ahí es “Colivoro”, y con ese nombre lleva más de cuarenta años haciendo folclore y humor costumbrista chilote. Iba último entre cuatro nombres y se llevó más de la mitad de los votos de su lista: 8.912 contra los 5.250 de la primera, que no salió.",
+        "gasto_texto": "No declaró",
+        "gasto_pie": "cuenta rechazada por el Servel"
+      },
+      {
+        "nombre": "Valeria Patricia Chacana Alarcón",
+        "partido": "Partido Comunista de Chile",
+        "circunscripcion": "Elqui",
+        "lista": "C",
+        "posicion": 5,
+        "tamano": 8,
+        "votos": 13539,
+        "pct": 47.0,
+        "gasto": 3174928,
+        "cuenta": "Aprueba",
+        "electo": true,
+        "texto": "Profesora de historia y geografía, tenía 26 años al asumir, y llevaba rato en la política de su región: fue dirigenta estudiantil en la federación de secundarios de Coquimbo y en la coordinadora nacional, trabajó como asesora en la Cámara de Diputados y en el Senado, y en mayo de 2023 ya había estado en una papeleta regional, como candidata a consejera constitucional. Desde la mitad de la lista se llevó casi la mitad de sus votos: 13.539, contra los 3.250 de la primera, que no salió."
+      },
+      {
+        "nombre": "Carlos Chandía Bravo",
+        "partido": "Unión Demócrata Independiente",
+        "circunscripcion": "Diguillín",
+        "lista": "V",
+        "posicion": 5,
+        "tamano": 5,
+        "votos": 5983,
+        "pct": 27.3,
+        "gasto": 8700975,
+        "cuenta": "Aprueba",
+        "electo": true,
+        "texto": "Antes de llegar al consejo que aprueba el presupuesto de Ñuble, él lo preparaba: fue jefe de la división de presupuesto del gobierno regional entre 2018 y 2021. Después fue director regional del Instituto Nacional del Deporte y administrador municipal de Ñiquén. Ingeniero civil industrial, de Santa Clara, Bulnes. Iba último entre cinco y fue el más votado de su lista por 150 votos: 5.983 contra los 5.833 del que la encabezaba, y eso que dos de sus compañeros gastaron más que él."
+      },
+      {
+        "nombre": "Carlos Jorge Ojeda Murillo",
+        "partido": "Partido Humanista",
+        "circunscripcion": "Arica",
+        "lista": "B",
+        "posicion": 7,
+        "tamano": 11,
+        "votos": 1302,
+        "pct": 17.0,
+        "gasto": 6996546,
+        "cuenta": "Aprueba con observaciones",
+        "electo": true,
+        "texto": "En Arica es el “Profe Ojeda”, y él cuenta que sus estudiantes y colegas le pusieron también “el hombre del megáfono”, por más de treinta años de marchas en las calles de la ciudad. Profesor de artes visuales, egresado en 1981 de la Universidad de Chile sede Arica, fundador del Partido Humanista en los años ochenta. Fue candidato a alcalde en 2004 y 2008, concejal electo de Arica en 2016, y dirigente del Colegio de Profesores, regional y nacional, hasta el año mismo de la elección. Iba séptimo entre once y sacó 1.302 votos, casi el triple de los 450 del que encabezaba la lista. No fue el que más votos sacó en su lista, pero sí el más votado de su partido, y por eso el cupo fue suyo."
+      }
+    ]
+  }
+]
